@@ -1,4 +1,21 @@
-# A Cybersecurity Student’s Guide to Film and TV
+# A List of Cybersecurity and Hacking Films, TV, and Documentaries
+
+### AI Cyberattacks
+
+- **Instadocs: AI Gone Wild** (2026) *-* on the summer 2026 Hugging Face attack
+- **Whisper Breach** (2025) — A former cyber warfare specialist and an ex-Navy SEAL investigate an artificial intelligence operation, uncovering a truth they once thought to be impossible.
+
+### AI Risk and Allegory
+
+- **The Big Reset 2.0** (2020) #Documentary — DW on the risks and rewards of AI.
+- **We Need to Talk About A.I.** (2020) #Documentary — Where AI is heading, including self-improving systems.
+- **Coded Bias** (2020) #Documentary — Bias in facial recognition and algorithms; relevant to governance.
+- **Do You Trust This Computer?** (2018) #Documentary — The dangers of artificial intelligence.
+- **Ex Machina** (2014) — A programmer tests an AI that manipulates him; good for containment and social engineering.
+- **Hide and Seek** (1984) — A young programmer's AI spreads to other computers, including a nuclear plant's.
+- **The Terminator movies** (1984–2019) — The other great blue-team/red-team allegory, with Skynet as a picture of one possible AI future.
+- **All of the Tron movies** (allegorical rendering of blue-team v. red-team)
+- **Colossus: The Forbin Project** (1970) — US and Soviet defense computers link up and take control.
 
 ### Blue Teams and DFIR
 
@@ -12,12 +29,49 @@
 - **CSI: Cyber** (2015–2016) — Procedural cases involving cybercrime and digital forensics; more case-of-the-week than realistic technical drama.
 - **NetForce** (1999) — A TV movie about an FBI unit defending the internet after a browser flaw lets an attacker take control.
 
-### Pentesting
+### Botnets
 
-- **The Matrix Reloaded** (2003) — Sequel to The Matrix, known for Trinity's realistic use of Nmap and an SSH exploit.
-- **Sneakers** (1992) — security testers, deception, and cryptography.
+- **Most Wanted: Teen Hacker** (2025) #Documentary — documentary series about Finnish hacker Julius Kivimäki (Lizard Squad) among others. Convicted of hacking a Finnish psychotherapy provider’s database and stealing patients’ confidential therapy records.
 
-### Insider Threat
+### Breaches
+
+- **Most Wanted: Teen Hacker** (2025) #Documentary — Finnish hacker Julius Kivimäki (Lizard Squad) documentary series follows his illegal activities, told alongside interviews with FBI agents, SWAT team members, and Kivimäki himself from prison, among others. Convicted of hacking a Finnish psychotherapy provider’s database and stealing patients’ confidential therapy records. Also turned gaming consoles into a botnet.
+- **Hackers Inc** (2023) #Documentary — One of Australia's large data breaches and the criminal groups behind such attacks.
+- **Invisible Hacker** (2023) — Two hackers try to stop a major breach at a US corporation.
+- **The Takeover** (2022) — a Dutch thriller involving an ethical hacker and a data breach.
+- **The Hacker** (2019) — An Indian intelligence agent hunts a gang that stole data from banks, telecoms and social networks.
+- **Ashley Madison: Sex, Lies & Cyber Attacks** (2016) — the Ashley Madison breach and its aftermath.
+
+### Cryptography
+
+- **The Imitation Game** (2014) — Alan Turing and the effort to break Enigma; takes liberties with history.
+
+### Cyberwarfare, State APTs or State-Sanctioned Private APTs, National Security, Greyhats
+
+- **Midnight in the War Room** (2026) — a newer documentary about cyberwar and its effects on people and institutions; it premiered at Black Hat USA in August 2026.
+- **A House of Dynamite** (2025) — Kathryn Bigelow’s political thriller follows U.S. officials as they respond to an unidentified intercontinental ballistic missile headed toward Chicago.  Themes of whether their alerts are false positives and how they deal with it.
+- **Dawn of Cyberwarfare** (2025) #Documentary — The effect of cyber operations on warfare.
+- **Mind Wave** (2024) — A cybersecurity expert is framed for an attack on China's internet.
+- **Cyber War 2022** (2023) #Documentary — Cyber activity in the war between Russia and Ukraine.
+- **The Undeclared War** (2022) — (TV show) A British cyberwar thriller about a cyberattack and the people working to respond to it.
+- **Drones, Hackers, and Mercenaries: The Future of War** (2021) #Documentary — Drones, Hackers and Mercenaries: The Future of War, from DW.
+- **The Perfect Weapon** (2020) — Documentary about cyber conflict and how governments use hacking and digital operations against one another.
+- **Inside the Russian Info War Machine** (2018) #Documentary — Russian trolls, hackers and information warfare.
+- **Zero Days** (2016) — Stuxnet and state-sponsored cyber operations.
+- **Cyber War** (2016) #Documentary — How governments build cyber defenses and recruit for cyber conflict.
+- **Backlight: Cyberjihad** (2016) #Documentary — Jihadist recruitment and activity online.
+- **Blackhat** (2015) a cross-border cybercrime investigation.
+- **WarGames: The Dead Code** (2008) — sequel involving a cyberattack simulator.
+- **Terminal Entry** (1987) — Picking up where War Games left off, this film tells the story of a group of high school students who unknowingly hack into the network of a dangerous terrorist organization under the impression they’re simply playing a game
+- **WarGames** (1983) — a teenager accesses a military computer.
+
+### Data Integrity, Evidence Integrity
+
+- **The Capture** (2019–present) — A British thriller about surveillance, manipulated video, and whether recorded evidence can be trusted.
+- **Digital Amnesia** (2014) #Documentary — How fragile digital storage is, and who is trying to preserve data.
+- **Killswitch** (2014) #Documentary — Threats to an open internet, including censorship and shutdowns.
+
+### Insider Threats
 
 - **Black Bag** (2025) — A spy thriller about a mole hunt after a dangerous piece of software goes missing.
 - **Reality** (2023) — Dramatizes the FBI questioning of Reality Winner over a leaked classified report, using the transcript.
@@ -30,56 +84,11 @@
 - **War on Whistleblowers: Free Press and the National Security State** (2013) #Documentary — Four government employees and contractors who exposed wrongdoing through the press.
 - **Breach** (2007) — The case of Robert Hanssen, the FBI agent who sold secrets to Moscow.
 
-### Sensitive Data Disclosure, Data Theft, Intellectual Property, Code Theft
-
-- [**Most Wanted: Teen Hacker**](https://www.imdb.com/title/tt37202552/) (2025) #Documentary — Finnish hacker Julius Kivimäki (Lizard Squad) documentary series follows his illegal activities, told alongside interviews with FBI agents, SWAT team members, and Kivimäki himself from prison, among others. Convicted of hacking a Finnish psychotherapy provider’s database and stealing patients’ confidential therapy records. Also turned gaming consoles into a botnet.
-- **The Billion Dollar Code** (2021) — German dramatized miniseries about artists and programmers who develop a digital-mapping technology and later challenge Google over it.
-- **Julian Assange: Revolution Now** (2020) #Documentary — Assange's path from coder to defendant.
-- **Enemies of the State** (2020) #Documentary — Matt DeHart, who said he held documents alleging CIA misconduct.
-- **Hero or Villain? The Prosecution of Julian Assange** (2019) #Documentary — An ABC Four Corners investigation of Assange.
-- **Edward Snowden: Whistleblower or Spy?** (2018) #Documentary — A retrospective on the Snowden disclosures.
-- **Meeting Snowden** (2017) #Documentary — A conversation with Snowden about surveillance and democracy.
-- **Kim Dotcom: Caught in the Web** (2017) #Documentary — Megaupload founder Kim Dotcom and the piracy and money-laundering case against him.
-- **Snowden** (2016) — Dramatized biographical thriller about Edward Snowden and the mass-surveillance disclosures.
-- **Risk** (2016) #Documentary — Laura Poitras's long, close look at Assange and WikiLeaks.
-- **Digitale Dissidenten** (2015) #Documentary — What whistleblowers, including Snowden, Binney and Drake, paid for speaking out.
-- **Terminal F/Chasing Edward Snowden** (2015) #Documentary — Why Edward Snowden leaked, and his flight to Hong Kong and Russia.
-- **Citizenfour** (2014) #Documentary — Edward Snowden and the journalists involved in the surveillance disclosures; focused on privacy, surveillance, and source security
-- **Who Am I: No System Is Safe** (2014) — German hacker culture and cybercrime.
-- **The Internet’s Own Boy: The Story of Aaron Swartz** (2014) #Documentary — programmer and information activist Aaron Swartz.
-- **The Fifth Estate** (2013) — WikiLeaks, leaks, and information ethics.
-- **The Assange Agenda: Surveillance, Democracy and You** (2013) #Documentary — Assange on government surveillance and democracy.
-- **TPB AFK: The Pirate Bay Away from Keyboard** (2013) #Documentary — The Pirate Bay founders and their copyright trial.
-- **Underground: The Julian Assange Story** (2012) — A drama about Julian Assange's years as a teenage hacker in Melbourne.
-- **WikiRebels** (2010) #Documentary — The origins of WikiLeaks.
-- **Antitrust** (2001) — corporate software, source code, and surveillance.
-
-### Botnets
-
-- [**Most Wanted: Teen Hacker**](https://www.imdb.com/title/tt37202552/) (2025) #Documentary — Finnish hacker Julius Kivimäki (Lizard Squad) documentary series follows his illegal activities, told alongside interviews with FBI agents, SWAT team members, and Kivimäki himself from prison, among others. Convicted of hacking a Finnish psychotherapy provider’s database and stealing patients’ confidential therapy records. Also turned gaming consoles into a botnet.
-
 ### Malware and Ransomware
 
 - **WANNACRY: Earth’s Deadliest \[Computer\] Virus** (2021) #Documentary — How the WannaCry ransomware worm spread.
 - **MY.DOOM: Earth’s Deadliest \[Computer\] Virus** (2021) #Documentary — The MyDoom email worm and why white-hat defenders matter.
 - **WannaCry: The Marcus Hutchins Story** (2019) #Documentary — Marcus Hutchins, who stopped WannaCry and was later arrested over banking malware.
-
-### Cyber Espionage
-
-- [**The Amateur**](https://www.imdb.com/title/tt0899043/) (2025) — Starring Rami Malek, a CIA analyst and hacker whose life is thrust into chaos after his wife is murdered.
-- **Tehran** (2020–present) — (TV show) Israeli spy thriller following Tamar Rabinyan, a Mossad agent and computer hacker who goes undercover in Tehran.
-- **Unit 8200** (2017) #Documentary — Israel's signals-intelligence Unit 8200 and how it trains its people.
-- **23** (1998) — German drama based on Karl Koch, who hacked military and government systems and sold to the KGB.
-- [**The KGB, The Computer and Me**](https://letterboxd.com/film/the-kgb-the-computer-and-me/) (1990) — About an investigation that led US intelligence to a computer programmer who worked for the KGB.
-
-### Breaches
-
-- [**Most Wanted: Teen Hacker**](https://www.imdb.com/title/tt37202552/) (2025) #Documentary — Finnish hacker Julius Kivimäki (Lizard Squad) documentary series follows his illegal activities, told alongside interviews with FBI agents, SWAT team members, and Kivimäki himself from prison, among others. Convicted of hacking a Finnish psychotherapy provider’s database and stealing patients’ confidential therapy records. Also turned gaming consoles into a botnet.
-- **Hackers Inc** (2023) #Documentary — One of Australia's large data breaches and the criminal groups behind such attacks.
-- **Invisible Hacker** (2023) — Two hackers try to stop a major breach at a US corporation.
-- **The Takeover** (2022) — a Dutch thriller involving an ethical hacker and a data breach.
-- **The Hacker** (2019) — An Indian intelligence agent hunts a gang that stole data from banks, telecoms and social networks.
-- **Ashley Madison: Sex, Lies & Cyber Attacks** (2016) — the Ashley Madison breach and its aftermath.
 
 ### Critical Infrastructure Cyberattacks
 
@@ -90,6 +99,14 @@
 - **Data Center: The True Cost of the Internet** (2016) #Documentary — Inside the data centers that run the internet; useful for physical security and availability.
 - **StuxNet: Cyberwar** (2011) #Documentary — Stuxnet and the damage it did to Iran's nuclear program.
 - **Live Free or Die Hard** (2007) — An action film, but its plot is a staged attack on traffic, financial and utility systems; dramatized, not realistic.
+
+### Cyber Espionage
+
+- **The Amateur** (2025) — Starring Rami Malek, a CIA analyst and hacker whose life is thrust into chaos after his wife is murdered.
+- **Tehran** (2020–present) — (TV show) Israeli spy thriller following Tamar Rabinyan, a Mossad agent and computer hacker who goes undercover in Tehran.
+- **Unit 8200** (2017) #Documentary — Israel's signals-intelligence Unit 8200 and how it trains its people.
+- **23** (1998) — German drama based on Karl Koch, who hacked military and government systems and sold to the KGB.
+- **The KGB, The Computer and Me** (1990) — About an investigation that led US intelligence to a computer programmer who worked for the KGB.
 
 ### Dark Web, Bullet-proof Hosting, Dark Web Marketplaces
 
@@ -108,9 +125,23 @@
 - **Inside The Dark Web** (2014) #Documentary — The web's hidden side and government and commercial surveillance.
 - **Black Mirror** (2011–present) — British anthology series exploring the unsettling effects of technology on society, relationships, privacy, and identity; most episodes tell a standalone story.
 
-### Logic Bombs
+### Financial Cybercrime, Cryptocurrency-Focused, Crypto Cybersecurity Investigations
 
-- **Reboot** (2012, short film) — a short thriller built around an iPhone and a race against time.
+- **LifeHack** (2025) — Four teenagers plan a cryptocurrency heist from their bedrooms in this action thriller shown entirely from the perspective of a computer screen.
+- **Bitconned** (2024)#Documentary — Netflix documentary about the Centra Tech cryptocurrency investment scam.
+- **Biggest Heist Ever** (2024)#Documentary - about crypto heist of Ilya Lichtenstein and FBI tracking of his crypto-laundering
+- **Money Electric: The Bitcoin Mystery** (2024) #Documentary — An HBO investigation into who created Bitcoin; its conclusion is disputed.
+- **Billion Dollar Heist** (2023) #Documentary— a feature documentary about the attempted $1 billion theft from Bangladesh Bank in 2016, including the money that was successfully stolen. 
+- **Trust No One: The Hunt for the Crypto King** (2022) #Documentary — Netflix documentary about the collapse of QuadrigaCX and the mystery surrounding its founder and missing customer funds.
+- **Hacker: Trust No One** (2021) — A hacker and his girlfriend land on a hit list over cryptocurrency (Hacker: Trust No One).
+- **Cryptopia: Bitcoin, Blockchains, And The Future Of The Internet** (2021) #Documentary — Cryptocurrency, blockchains and the disputes around them.
+- **King of Crime** (2018) — A British crime boss moves his empire online.
+- **The Crash** (2017) — White-collar criminals are recruited to stop a financial cyberattack.
+- **Firewall** (2006) — a bank security specialist is targeted through his family.
+- **Swordfish** (2001) — a hacker recruited for a high-stakes digital theft.
+- **Office Space** (1999) — A comedy built on a "salami slicing" insider fraud.
+- **Prime Risk** (1985) — A scheme to defraud ATMs and attack the Federal Reserve.
+- **Hot Millions** (1968) — An early comedy about computer embezzlement through fake companies.
 
 ### Hacker Culture
 
@@ -142,19 +173,66 @@
 - **Hackers** (1995) — a cult classic about young hackers and a corporate conspiracy.
 - **Hackers: Wizards of the Electronic Age** (1985) #Documentary — Early hackers and PC pioneers, including Steve Wozniak.
 
+### Hacking Elections
+
+- **Kill Chain: The Cyber War on America’s Elections** (2020) — Documentary following election-security researchers investigating vulnerabilities in voting systems.
+- **American Thief** (2020) — A teenage hacker is pulled into a plot against the 2016 election.
+- **Interference: Democracy at Risk** (2020) #Documentary — Threats to elections, including disinformation.
+- **The Great Hack** (2019) — Cambridge Analytica, data, and political influence.
+- **Hacking Democracy** (2006) — investigators and activists examine voting-machine security and election integrity.
+- **Man of the Year** (2006) — A political comedy in which a voting-machine software fault decides a presidential race.
+
+### Hacking the Human Body, Cyborgs
+
+- **I Am Machine** (2025) — story of hacker Len Noe, who implanted microchips and devices into his body, undergoing a futuristic transformation that turns him into something once believed to be physically impossible.
+
 ### Hacktivism
 
 - **We Are Legion: The Story of the Hacktivists** (2012) #Documentary— hacktivism and Anonymous.
 
+### Identity Theft
+
+- **Logout** (2025) — An influencer who is just shy of 10 million social media followers finds himself in a scary situation when a stalker-like superfan steals his phone, putting not only his personal information at risk, but also his career and livelihood.
+- **Password** (2019) — A police officer hunts a criminal who wrecks lives by breaking passwords.
+- **Hacker** (2016) — online fraud and identity theft.
+- **The Net 2.0** (2006) — A systems analyst finds her identity stolen on arriving in Istanbul.
+- **Identity Theft** (2004) — A TV movie based on Michelle Brown's identity-theft ordeal.
+- **The Net** (1995) — identity theft and manipulated digital records.
+- **Paper Man** (1971) — Students invent a fictitious person through a computer glitch; an early take on synthetic identity.
+
+### Logic Bombs
+
+- **Reboot** (2012, short film) — a short thriller built around an iPhone and a race against time.
+
+### Open Source Intelligence (OSINT), and Amateur Online Investigations
+
+- **Missing** (2023) — A daughter uses online tools and accounts to trace her missing mother.
+- **Trust No One: The Hunt for the Crypto King** (2022) — Netflix documentary about the collapse of QuadrigaCX and the mystery surrounding its founder and missing customer funds. Includes victims doing amateur investigations of the founder.
+- **Kimi** (2022) — A tech worker reviewing voice-assistant audio hears evidence of a crime; also a privacy case.
+- **Don’t F\*ck with Cats: Hunting an Internet Killer** (2019) — Netflix true-crime docuseries about an online community of sleuths investigating videos and helping identify a person responsible for posting videos of animal abuse and murder.
+- **Searching** (2018) — A father searches his missing daughter's laptop and online accounts.
+- **Big Data: The Shell Investigation** (2013) #Documentary — Journalists use open sources such as LinkedIn to investigate Shell's dealings with Iran.
+- **The Bling Ring** (2013) — Based on the thieves who used online information to find when celebrities were away.
+- **Untraceable** (2008) — An FBI cybercrime agent tracks a killer who livestreams. Graphic.
+
+### Pentesting
+
+- **The Matrix Reloaded** (2003) — Sequel to The Matrix, known for Trinity's realistic use of Nmap and an SSH exploit.
+- **Sneakers** (1992) — security testers, deception, and cryptography.
+
+### Phishing
+
+- **The Beekeeper** (2024) — When his good-natured landlady loses millions to a phishing scam, retired “Beekeeper” goes on a rampage seeking justice. Less focused on tech, more on violence.
+
 ### Phreaking
 
-- [**Joybubbles**](https://festival.sundance.org/program/film/6932fad21a5535277891b127) (2026)#Documentary - about Joe Engressia. Born blind, Engressia developed an obsession with the telephone system after discovering he could manipulate it through sound, which ultimately paved the way for phone phreaking and modern hacking culture.
+- **Joybubbles** (2026)#Documentary - about Joe Engressia. Born blind, Engressia developed an obsession with the telephone system after discovering he could manipulate it through sound, which ultimately paved the way for phone phreaking and modern hacking culture.
 - **Takedown / Track Down** (2000) — a dramatization of the pursuit of Kevin Mitnick.
 - **Hackers** (1995) — a cult classic about young hackers and a corporate conspiracy.
 
 ### Pre-texting, Fraud, Scamming, Social Engineering
 
-- [**Sweepstakes**](https://www.sweepstakesfilm.com/) (2025) — Directed by Stephen Williams, this film chronicles his stepmother’s experience sending money to what she believed were legitimate sweepstakes and contests, when in fact they were malicious scams carried out by fraudsters preying not only on her but on a wider, already at-risk population: the elderly.
+- **Sweepstakes** (2025) — Directed by Stephen Williams, this film chronicles his stepmother’s experience sending money to what she believed were legitimate sweepstakes and contests, when in fact they were malicious scams carried out by fraudsters preying not only on her but on a wider, already at-risk population: the elderly.
 - **Ghuspaithiya** (2024) — An Indian thriller about social-media risks and privacy breaches.
 - **Conned: A True Story** (2023) — Several people's experiences of being scammed.
 - **KnowBe4: The Making Of A Unicorn** (2020) #Documentary — A short company profile of security-awareness firm KnowBe4, featuring Kevin Mitnick; promotional in nature.
@@ -163,19 +241,31 @@
 - **Catch Me if You Can** (2002) — Frank Abagnale's impersonation and check fraud; a study in pretexting, though his own account has been widely disputed.
 - **Takedown / Track Down** (2000) — a dramatization of the pursuit of Kevin Mitnick.
 
-### Identity Theft
+### Infrastructural Social Engineering, Corporate Data Collection, Data Privacy, Data Brokers
 
-- [**Logout**](https://www.imdb.com/title/tt27721892/?ref_=ttpl_ov_bk) (2025) — An influencer who is just shy of 10 million social media followers finds himself in a scary situation when a stalker-like superfan steals his phone, putting not only his personal information at risk, but also his career and livelihood.
-- **Password** (2019) — A police officer hunts a criminal who wrecks lives by breaking passwords.
-- **Hacker** (2016) — online fraud and identity theft.
-- **The Net 2.0** (2006) — A systems analyst finds her identity stolen on arriving in Istanbul.
-- **Identity Theft** (2004) — A TV movie based on Michelle Brown's identity-theft ordeal.
-- **The Net** (1995) — identity theft and manipulated digital records.
-- **Paper Man** (1971) — Students invent a fictitious person through a computer glitch; an early take on synthetic identity.
+- **The Audacity** (2026–present) — TV-series - AMC dark comedy-drama about Silicon Valley’s tech elite, the exploitation of personal data, a depressed AI chat assistant, and a Palantir-like company at the center. Hilarious.
+- **CTRL** (2024) — A thriller about an AI assistant given control of a woman's digital life.
+- **The Social Dilemma** (2020) — Documentary about social-media platforms, personal data, and the effects of recommendation systems; more tech-and-privacy than hacking.
+- **The Great Hack** (2019) — Cambridge Analytica, data, and political influence.
+- **Years and Years** (2019) — A family drama tracing how technology and political change reshape everyday life; more social dystopia than hacking.
+- **HAK\_MTL** (2019) #Documentary — Canadian hackers test tech companies' privacy claims.
+- **Anon** (2018) — a surveillance-heavy near future.
+- **The Creepy Line** (2018) #Documentary — An argument about Google and Facebook's data use and influence; has a clear political slant.
+- **The Circle** (2017) — corporate data collection and privacy.
+- **Facebook: Cracking the Code** (2017) #Documentary — Facebook's tracking, targeted advertising and false information.
+- **What Makes You Click** (2016) #Documentary — How sites and apps are designed to hold attention and drive spending.
+- **Mapping the Future** (2015) #Documentary — How data gathered online is used to predict behavior.
+- **Open Windows** (2014) — digital surveillance and online manipulation.
+- **The Human Face of Big Data** (2014) #Documentary — The promise and price of big data.
+- **Terms and Conditions May Apply** (2013) — how online services’ terms and data practices affect privacy
+- **In Google We Trust** (2013) #Documentary — How online activity is tracked and recorded.
+- **The Value of Your Personal Data** (2013) #Documentary — Who collects and buys personal data, and how to take back control.
+- **Disconnect** (2012) — several stories about online privacy, identity, and abuse.
+- **The Social Network** (2010) — the founding of Facebook, with issues around data and intellectual property.
 
 ### Romance Scams, Social Engineering, Spoofing, Deep-fakes, Catfishing, Online Harassment
 
-- [**Super Scam Me**](https://www.imdb.com/title/tt46027225/) (2026) — The romance scam industry is thrust into the spotlight in this documentary following journalist Mariana Van Zeller as she goes undercover across the United States, all the way to Africa, exposing the dark web networks that turn heartbreak into a lucrative global enterprise.
+- **Super Scam Me** (2026) — The romance scam industry is thrust into the spotlight in this documentary following journalist Mariana Van Zeller as she goes undercover across the United States, all the way to Africa, exposing the dark web networks that turn heartbreak into a lucrative global enterprise.
 - **Sweet Bobby: My Catfish Nightmare** (2024) — Netflix documentary about Kirat Assi, who was deceived for years by her cousin posing as a man named Bobby in an online relationship.
 - **How I Faked My Life With AI** (2024) #Documentary — A filmmaker builds an AI copy of himself; relevant to deepfakes.
 - **The Tinder Swindler** (2022) #Documentary — Women defrauded of large sums by a man posing as a wealthy suitor.
@@ -189,19 +279,31 @@
 - **Cyberbully** (2015) — A British TV drama (with Maisie Williams) about a teenager coerced by an anonymous hacker.
 - **Catfish** (2010) — Documentary about an online relationship that raises questions about identity and deception on social media;
 
-### Phishing
+### Sensitive Data Disclosure, Data Theft, Intellectual Property, Code Theft
 
-- [**The Beekeeper**](https://en.wikipedia.org/wiki/The_Beekeeper_(2024_film)) (2024) — When his good-natured landlady loses millions to a phishing scam, retired “Beekeeper” goes on a rampage seeking justice. Less focused on tech, more on violence.
+- **Most Wanted: Teen Hacker** (2025) #Documentary — documentary series about Finnish hacker Julius Kivimäki (Lizard Squad) convicted of hacking a Finnish psychotherapy provider’s database and stealing patients’ confidential therapy records.
+- **The Billion Dollar Code** (2021) — German dramatized miniseries about artists and programmers who develop a digital-mapping technology and later challenge Google over it.
+- **Julian Assange: Revolution Now** (2020) #Documentary — Assange's path from coder to defendant.
+- **Enemies of the State** (2020) #Documentary — Matt DeHart, who said he held documents alleging CIA misconduct.
+- **Hero or Villain? The Prosecution of Julian Assange** (2019) #Documentary — An ABC Four Corners investigation of Assange.
+- **Edward Snowden: Whistleblower or Spy?** (2018) #Documentary — A retrospective on the Snowden disclosures.
+- **Meeting Snowden** (2017) #Documentary — A conversation with Snowden about surveillance and democracy.
+- **Kim Dotcom: Caught in the Web** (2017) #Documentary — Megaupload founder Kim Dotcom and the piracy and money-laundering case against him.
+- **Snowden** (2016) — Dramatized biographical thriller about Edward Snowden and the mass-surveillance disclosures.
+- **Risk** (2016) #Documentary — Laura Poitras's long, close look at Assange and WikiLeaks.
+- **Digitale Dissidenten** (2015) #Documentary — What whistleblowers, including Snowden, Binney and Drake, paid for speaking out.
+- **Terminal F/Chasing Edward Snowden** (2015) #Documentary — Why Edward Snowden leaked, and his flight to Hong Kong and Russia.
+- **Citizenfour** (2014) #Documentary — Edward Snowden and the journalists involved in the surveillance disclosures; focused on privacy, surveillance, and source security
+- **Who Am I: No System Is Safe** (2014) — German hacker culture and cybercrime.
+- **The Internet’s Own Boy: The Story of Aaron Swartz** (2014) #Documentary — programmer and information activist Aaron Swartz.
+- **The Fifth Estate** (2013) — WikiLeaks, leaks, and information ethics.
+- **The Assange Agenda: Surveillance, Democracy and You** (2013) #Documentary — Assange on government surveillance and democracy.
+- **TPB AFK: The Pirate Bay Away from Keyboard** (2013) #Documentary — The Pirate Bay founders and their copyright trial.
+- **Underground: The Julian Assange Story** (2012) — A drama about Julian Assange's years as a teenage hacker in Melbourne.
+- **WikiRebels** (2010) #Documentary — The origins of WikiLeaks.
+- **Antitrust** (2001) — corporate software, source code, and surveillance.
 
-### War Driving
-
-- **Wardriver** (2026) — a crime thriller about a hacker for hire.
-
-### Hacking the Human Body, Cyborgs
-
-- [**I Am Machine**](https://www.imdb.com/title/tt38354070/) (2025) — What happens when a hacker breaches his own skin? This film tells the true story of Len Noe, who implanted microchips and devices into his body, undergoing a futuristic transformation that turns him into something once believed to be physically impossible.
-
-## Data, surveillance, technology
+### Surveillance, technology, data
 
 - **Surveilled** (2024) #Documentary — Ronan Farrow on the commercial spyware industry.
 - **Unlocked** (2023) — A man uses a lost phone to install spyware and stalk its owner.
@@ -236,113 +338,7 @@
 - **1984** (1984) — state surveillance and control.
 - **The Conversation** (1974) — surveillance and privacy.
 
-### Data Integrity, Evidence Integrity
-
-- **The Capture** (2019–present) — A British thriller about surveillance, manipulated video, and whether recorded evidence can be trusted.
-- **Digital Amnesia** (2014) #Documentary — How fragile digital storage is, and who is trying to preserve data.
-- **Killswitch** (2014) #Documentary — Threats to an open internet, including censorship and shutdowns.
-
-### Cyberwarfare, State APTs or State-Sanctioned Private APTs, National Security, Greyhats
-
-- **Midnight in the War Room** (2026) — a newer documentary about cyberwar and its effects on people and institutions; it premiered at Black Hat USA in August 2026.
-- **A House of Dynamite** (2025) — Kathryn Bigelow’s political thriller follows U.S. officials as they respond to an unidentified intercontinental ballistic missile headed toward Chicago.  Themes of whether their alerts are false positives and how they deal with it.
-- **Dawn of Cyberwarfare** (2025) #Documentary — The effect of cyber operations on warfare.
-- **Mind Wave** (2024) — A cybersecurity expert is framed for an attack on China's internet.
-- **Cyber War 2022** (2023) #Documentary — Cyber activity in the war between Russia and Ukraine.
-- **The Undeclared War** (2022) — (TV show) A British cyberwar thriller about a cyberattack and the people working to respond to it.
-- **Drones, Hackers, and Mercenaries: The Future of War** (2021) #Documentary — Drones, Hackers and Mercenaries: The Future of War, from DW.
-- **The Perfect Weapon** (2020) — Documentary about cyber conflict and how governments use hacking and digital operations against one another.
-- **Inside the Russian Info War Machine** (2018) #Documentary — Russian trolls, hackers and information warfare.
-- **Zero Days** (2016) — Stuxnet and state-sponsored cyber operations.
-- **Cyber War** (2016) #Documentary — How governments build cyber defenses and recruit for cyber conflict.
-- **Backlight: Cyberjihad** (2016) #Documentary — Jihadist recruitment and activity online.
-- **Blackhat** (2015) a cross-border cybercrime investigation.
-- **WarGames: The Dead Code** (2008) — sequel involving a cyberattack simulator.
-- [**Terminal Entry**](https://en.wikipedia.org/wiki/Terminal_Entry) (1987) — Picking up where War Games left off, this film tells the story of a group of high school students who unknowingly hack into the network of a dangerous terrorist organization under the impression they’re simply playing a game
-- **WarGames** (1983) — a teenager accesses a military computer.
-
-### Infrastructural Social Engineering, Corporate Data Collection, Data Privacy, Data Brokers
-
-- **The Audacity** (2026–present) — TV-series - AMC dark comedy-drama with Zach Galifinakis about Silicon Valley’s tech elite, a scandal involving the exploitation of personal data.  Includes an AI chat assistant and a Palantir-like company at the center. Hilarious.
-- **CTRL** (2024) — A thriller about an AI assistant given control of a woman's digital life.
-- **The Social Dilemma** (2020) — Documentary about social-media platforms, personal data, and the effects of recommendation systems; more tech-and-privacy than hacking.
-- **The Great Hack** (2019) — Cambridge Analytica, data, and political influence.
-- **Years and Years** (2019) — A family drama tracing how technology and political change reshape everyday life; more social dystopia than hacking.
-- **HAK\_MTL** (2019) #Documentary — Canadian hackers test tech companies' privacy claims.
-- **Anon** (2018) — a surveillance-heavy near future.
-- **The Creepy Line** (2018) #Documentary — An argument about Google and Facebook's data use and influence; has a clear political slant.
-- **The Circle** (2017) — corporate data collection and privacy.
-- **Facebook: Cracking the Code** (2017) #Documentary — Facebook's tracking, targeted advertising and false information.
-- **What Makes You Click** (2016) #Documentary — How sites and apps are designed to hold attention and drive spending.
-- **Mapping the Future** (2015) #Documentary — How data gathered online is used to predict behavior.
-- **Open Windows** (2014) — digital surveillance and online manipulation.
-- **The Human Face of Big Data** (2014) #Documentary — The promise and price of big data.
-- **Terms and Conditions May Apply** (2013) — how online services’ terms and data practices affect privacy
-- **In Google We Trust** (2013) #Documentary — How online activity is tracked and recorded.
-- **The Value of Your Personal Data** (2013) #Documentary — Who collects and buys personal data, and how to take back control.
-- **Disconnect** (2012) — several stories about online privacy, identity, and abuse.
-- **The Social Network** (2010) — the founding of Facebook, with issues around data and intellectual property.
-
-### Hacking Elections
-
-- **Kill Chain: The Cyber War on America’s Elections** (2020) — Documentary following election-security researchers investigating vulnerabilities in voting systems.
-- **American Thief** (2020) — A teenage hacker is pulled into a plot against the 2016 election.
-- **Interference: Democracy at Risk** (2020) #Documentary — Threats to elections, including disinformation.
-- **The Great Hack** (2019) — Cambridge Analytica, data, and political influence.
-- **Hacking Democracy** (2006) — investigators and activists examine voting-machine security and election integrity.
-- **Man of the Year** (2006) — A political comedy in which a voting-machine software fault decides a presidential race.
-
-## AI Cyberattacks
-
-- **Instadocs: AI Gone Wild** (2026) *-* on the summer 2026 Hugging Face attack
-- [**Whisper Breach**](https://www.imdb.com/title/tt32452610/plotsummary/?ref_=tt_stry_pl) (2025) — A former cyber warfare specialist and an ex-Navy SEAL investigate an artificial intelligence operation, uncovering a truth they once thought to be impossible.
-
-### AI Risk and Allegory
-
-- **The Big Reset 2.0** (2020) #Documentary — DW on the risks and rewards of AI.
-- **We Need to Talk About A.I.** (2020) #Documentary — Where AI is heading, including self-improving systems.
-- **Coded Bias** (2020) #Documentary — Bias in facial recognition and algorithms; relevant to governance.
-- **Do You Trust This Computer?** (2018) #Documentary — The dangers of artificial intelligence.
-- **Ex Machina** (2014) — A programmer tests an AI that manipulates him; good for containment and social engineering.
-- **Hide and Seek** (1984) — A young programmer's AI spreads to other computers, including a nuclear plant's.
-- **The Terminator movies** (1984–2019) — The other great blue-team/red-team allegory, with Skynet as a picture of one possible AI future.
-- **All of the Tron movies** (allegorical rendering of blue-team v. red-team)
-- **Colossus: The Forbin Project** (1970) — US and Soviet defense computers link up and take control.
-
-### Open Source Intelligence (OSINT), and Amateur Online Investigations
-
-- **Missing** (2023) — A daughter uses online tools and accounts to trace her missing mother.
-- **Trust No One: The Hunt for the Crypto King** (2022) — Netflix documentary about the collapse of QuadrigaCX and the mystery surrounding its founder and missing customer funds. Includes victims doing amateur investigations of the founder.
-- **Kimi** (2022) — A tech worker reviewing voice-assistant audio hears evidence of a crime; also a privacy case.
-- **Don’t F\*ck with Cats: Hunting an Internet Killer** (2019) — Netflix true-crime docuseries about an online community of sleuths investigating videos and helping identify a person responsible for posting videos of animal abuse and murder.
-- **Searching** (2018) — A father searches his missing daughter's laptop and online accounts.
-- **Big Data: The Shell Investigation** (2013) #Documentary — Journalists use open sources such as LinkedIn to investigate Shell's dealings with Iran.
-- **The Bling Ring** (2013) — Based on the thieves who used online information to find when celebrities were away.
-- **Untraceable** (2008) — An FBI cybercrime agent tracks a killer who livestreams. Graphic.
-
-### Financial Cybercrime, Cryptocurrency-Focused, Crypto Cybersecurity Investigations
-
-- [**LifeHack**](https://en.wikipedia.org/wiki/LifeHack_(film)) (2025) — Four teenagers plan a cryptocurrency heist from their bedrooms in this action thriller shown entirely from the perspective of a computer screen.
-- **Bitconned** (2024)#Documentary — Netflix documentary about the Centra Tech cryptocurrency investment scam.
-- **Biggest Heist Ever** (2024)#Documentary - about crypto heist of Ilya Lichtenstein and FBI tracking of his crypto-laundering
-- **Money Electric: The Bitcoin Mystery** (2024) #Documentary — An HBO investigation into who created Bitcoin; its conclusion is disputed.
-- **Billion Dollar Heist** (2023) #Documentary— a feature documentary about the attempted $1 billion theft from Bangladesh Bank in 2016, including the money that was successfully stolen. Probably the closest match to a cybercrime true-crime documentary.
-- **Trust No One: The Hunt for the Crypto King** (2022) #Documentary — Netflix documentary about the collapse of QuadrigaCX and the mystery surrounding its founder and missing customer funds.
-- **Hacker: Trust No One** (2021) — A hacker and his girlfriend land on a hit list over cryptocurrency (Hacker: Trust No One).
-- **Cryptopia: Bitcoin, Blockchains, And The Future Of The Internet** (2021) #Documentary — Cryptocurrency, blockchains and the disputes around them.
-- **King of Crime** (2018) — A British crime boss moves his empire online.
-- **The Crash** (2017) — White-collar criminals are recruited to stop a financial cyberattack.
-- **Firewall** (2006) — a bank security specialist is targeted through his family.
-- **Swordfish** (2001) — a hacker recruited for a high-stakes digital theft.
-- **Office Space** (1999) — A comedy built on a "salami slicing" insider fraud.
-- **Prime Risk** (1985) — A scheme to defraud ATMs and attack the Federal Reserve.
-- **Hot Millions** (1968) — An early comedy about computer embezzlement through fake companies.
-
-### Cryptography
-
-- **The Imitation Game** (2014) — Alan Turing and the effort to break Enigma; takes liberties with history.
-
-## Tech industry and computer culture
+### Tech industry and computer culture
 
 - **The Antisocial Network: Memes to Mayhem** (2024) — Documentary about an online community and the way its culture and beliefs developed.
 - **General Magic** (2018) #Documentary — General Magic and the forerunner of the smartphone.
@@ -356,3 +352,9 @@
 - **The Code** (2001) #Documentary — The first decade of GNU/Linux.
 - **Revolution OS** (2001) #Documentary — The free software and open source movements.
 - **Pirates of Silicon Valley** (1999) — The early rivalry between Apple and Microsoft.
+
+### War Driving
+
+- **Wardriver** (2026) — a crime thriller about a hacker for hire.
+
+
