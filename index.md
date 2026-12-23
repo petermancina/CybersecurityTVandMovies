@@ -358,3 +358,7 @@
 - **Wardriver** (2026) — a crime thriller about a hacker for hire.
 
 
+
+### Videos I still need to incorporate into the categories above
+- **no_rollback cyberattack/hacking/malware videos by Cybernews** <https://www.youtube.com/playlist?list=PLa8oKYy_2UcMwZCA5vHL7cN_4Thbht3N1> 
+
