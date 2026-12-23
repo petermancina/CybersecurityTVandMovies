@@ -111,7 +111,7 @@
 
 ### Dark Web, Bullet-proof Hosting, Dark Web Marketplaces
 
-- **Luther: The Fallen Sun** (2023) — Idris Elba’s detective hunts a killer who uses surveillance and a hidden online livestream to attract paying viewers. That’s likely the film you’re thinking of.
+- **Luther: The Fallen Sun** (2023) — Idris Elba’s detective hunts a killer who uses surveillance and a hidden online livestream to attract paying viewers.
 - **Cyberbunker: The Criminal Underworld** (2023) #documentary.
 - **@** (2023) — An ethical hacker confronts crime on the dark web.
 - **Cyber Hell: Exposing an Internet Horror** (2022) #Documentary — How journalists and police exposed an online sexual-exploitation network in South Korean chat rooms.
