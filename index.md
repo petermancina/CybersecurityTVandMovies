@@ -1,8 +1,12 @@
-# A List of Cybersecurity Movies, TV, and Documentaries
+# Cybersecurity Movies, TV, and Documentaries List
+
+Welcome to the Cybersecurity Movies, TV, and Documentaries List! I have tried to include movies and tv that will help us learn more about real cybersecurity incidents, defenders, attackers, attack types, defensive strategies and controls. Some are more entertaining than informative, but even those that are implausible in the list might give us insights about other things that we do in our daily work. It is inspired by and includes many films in the [Hacker's Movie Guide](https://cybersecurityventures.com/movies-about-cybersecurity-and-hacking/), and it also includes films and tv that my cybersecurity instructors and other students have introduced to me. It also includes various entries I have come across and watched on my own through my own curiosity.
+
+If you know of other cybersecurity films that are informative, that explore real topics in cybersecurity, that describe realistic or real cybersecurity incidents, that highlight real blue or red-teaming, or AI cybersecurity, or that are totally fictional but that use plausibly realistic attacks/defenses and want me to add them, reach out and share the title, year, maybe director or some other info that I can use to independently find it online (no uls/links please)! I'm not going to include any super-far-fetched AI sci-fi action (think Avengers: Age of Ultron) unless there really is a clear line to real cybersecurity techniques (for instance, I've included The Matrix - Trinity runs an nmap!). For now, please only films in English or that have been subtitled in English.
 
 ### AI Cyberattacks
 
-- **Instadocs: AI Gone Wild** (2026) *-* on the summer 2026 Hugging Face attack
+- **Instadocs: AI Gone Wild** (2026) — on the summer 2026 Hugging Face attack
 - **Whisper Breach** (2025) — A former cyber warfare specialist and an ex-Navy SEAL investigate an artificial intelligence operation, uncovering a truth they once thought to be impossible.
 
 ### AI Risk and Allegory
@@ -13,8 +17,8 @@
 - **Do You Trust This Computer?** (2018) #Documentary — The dangers of artificial intelligence.
 - **Ex Machina** (2014) — A programmer tests an AI that manipulates him; good for containment and social engineering.
 - **Hide and Seek** (1984) — A young programmer's AI spreads to other computers, including a nuclear plant's.
-- **The Terminator movies** (1984–2019) — The other great blue-team/red-team allegory, with Skynet as a picture of one possible AI future.
-- **All of the Tron movies** (allegorical rendering of blue-team v. red-team)
+- **The Terminator** (1984) — A blue-team/red-team allegory, with Skynet as a picture of one possible AI future.
+- **Tron** (1982) (allegorical rendering of blue-team v. red-team)
 - **Colossus: The Forbin Project** (1970) — US and Soviet defense computers link up and take control.
 
 ### Blue Teams, Digital Forensics, Incident Response (DFIR)
@@ -22,7 +26,7 @@
 - **Cybercrime: Fallout** (2024) #Documentary — The damage cyberattacks do, told by business owners and security experts.
 - **The Undeclared War** (2022) — (TV show) A British cyberwar thriller about a cyberattack and the people working to respond to it.
 - **Cyber Crime: The Dark Web Uncovered** (2022) #Documentary — Security practitioners on how to protect yourself from cybercrime.
-- **Hacking Google** (2022)#Documentary - (on YouTube) Interviews with Blue and Red Team members at Google, highlights the cyberattack on Google named Operation Aurora
+- **Hacking Google** (2022) #Documentary - (on YouTube) Interviews with Blue and Red Team members at Google, highlights the cyberattack on Google named Operation Aurora
 - **21st Century Hackers** (2021) #Documentary — White-hat hackers who work to protect consumers.
 - **Cyber Crime** (2019) #Documentary — Cybercrime experts on what attacks cost businesses and people.
 - **The Defenders** (2018) — follows cybersecurity professionals responding to major attacks, including incidents involving the London Olympics, *The New York Times*, Sony Pictures, and San Francisco’s transit system.
