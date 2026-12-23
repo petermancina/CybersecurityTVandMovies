@@ -1,4 +1,4 @@
-# A List of Cybersecurity and Hacking Movies, TV, and Documentaries
+# A List of Cybersecurity Movies, TV, and Documentaries
 
 ### AI Cyberattacks
 
