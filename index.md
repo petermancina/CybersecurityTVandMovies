@@ -46,6 +46,8 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 - **Instadocs: AI Gone Wild** (2026) — on the summer 2026 Hugging Face attack
 - **Whisper Breach** (2025) — A former cyber warfare specialist and an ex-Navy SEAL investigate an artificial intelligence operation, uncovering a truth they once thought to be impossible.
 
+[↑ Back to List Categories](#list-categories)
+
 ### AI Risk and Allegory
 
 - **The Big Reset 2.0** (2020) #Documentary — DW on the risks and rewards of AI.
@@ -57,6 +59,8 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 - **The Terminator** (1984) — A blue-team/red-team allegory, with Skynet as a picture of one possible AI future.
 - **Tron** (1982) (allegorical rendering of blue-team v. red-team)
 - **Colossus: The Forbin Project** (1970) — US and Soviet defense computers link up and take control.
+
+[↑ Back to List Categories](#list-categories)
 
 ### Blue Teams, Digital Forensics, Incident Response (DFIR)
 
@@ -71,9 +75,13 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 - **CSI: Cyber** (2015–2016) — Procedural cases involving cybercrime and digital forensics; more case-of-the-week than realistic technical drama.
 - **NetForce** (1999) — A TV movie about an FBI unit defending the internet after a browser flaw lets an attacker take control.
 
+[↑ Back to List Categories](#list-categories)
+
 ### Botnets
 
 - **Most Wanted: Teen Hacker** (2025) #Documentary — documentary series about Finnish hacker Julius Kivimäki (Lizard Squad) among others. Convicted of hacking a Finnish psychotherapy provider’s database and stealing patients’ confidential therapy records.
+
+[↑ Back to List Categories](#list-categories)
 
 ### Breaches
 
@@ -84,9 +92,13 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 - **The Hacker** (2019) — An Indian intelligence agent hunts a gang that stole data from banks, telecoms and social networks.
 - **Ashley Madison: Sex, Lies & Cyber Attacks** (2016) — the Ashley Madison breach and its aftermath.
 
+[↑ Back to List Categories](#list-categories)
+
 ### Cryptography
 
 - **The Imitation Game** (2014) — Alan Turing and the effort to break Enigma; takes liberties with history.
+
+[↑ Back to List Categories](#list-categories)
 
 ### Cyberwarfare, State APTs or State-Sanctioned Private APTs, National Security, Greyhats
 
@@ -107,11 +119,15 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 - **Terminal Entry** (1987) — Picking up where War Games left off, this film tells the story of a group of high school students who unknowingly hack into the network of a dangerous terrorist organization under the impression they’re simply playing a game
 - **WarGames** (1983) — a teenager accesses a military computer.
 
+[↑ Back to List Categories](#list-categories)
+
 ### Data Integrity, Evidence Integrity
 
 - **The Capture** (2019–present) — A British thriller about surveillance, manipulated video, and whether recorded evidence can be trusted.
 - **Digital Amnesia** (2014) #Documentary — How fragile digital storage is, and who is trying to preserve data.
 - **Killswitch** (2014) #Documentary — Threats to an open internet, including censorship and shutdowns.
+
+[↑ Back to List Categories](#list-categories)
 
 ### Insider Threats
 
@@ -126,11 +142,15 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 - **War on Whistleblowers: Free Press and the National Security State** (2013) #Documentary — Four government employees and contractors who exposed wrongdoing through the press.
 - **Breach** (2007) — The case of Robert Hanssen, the FBI agent who sold secrets to Moscow.
 
+[↑ Back to List Categories](#list-categories)
+
 ### Malware and Ransomware
 
 - **WANNACRY: Earth’s Deadliest \[Computer\] Virus** (2021) #Documentary — How the WannaCry ransomware worm spread.
 - **MY.DOOM: Earth’s Deadliest \[Computer\] Virus** (2021) #Documentary — The MyDoom email worm and why white-hat defenders matter.
 - **WannaCry: The Marcus Hutchins Story** (2019) #Documentary — Marcus Hutchins, who stopped WannaCry and was later arrested over banking malware.
+
+[↑ Back to List Categories](#list-categories)
 
 ### Critical Infrastructure Cyberattacks
 
@@ -142,6 +162,8 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 - **StuxNet: Cyberwar** (2011) #Documentary — Stuxnet and the damage it did to Iran's nuclear program.
 - **Live Free or Die Hard** (2007) — An action film, but its plot is a staged attack on traffic, financial and utility systems; dramatized, not realistic.
 
+[↑ Back to List Categories](#list-categories)
+
 ### Cyber Espionage
 
 - **The Amateur** (2025) — Starring Rami Malek, a CIA analyst and hacker whose life is thrust into chaos after his wife is murdered.
@@ -149,6 +171,8 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 - **Unit 8200** (2017) #Documentary — Israel's signals-intelligence Unit 8200 and how it trains its people.
 - **23** (1998) — German drama based on Karl Koch, who hacked military and government systems and sold to the KGB.
 - **The KGB, The Computer and Me** (1990) — About an investigation that led US intelligence to a computer programmer who worked for the KGB.
+
+[↑ Back to List Categories](#list-categories)
 
 ### Dark Web, Bullet-proof Hosting, Dark Web Marketplaces
 
@@ -167,6 +191,8 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 - **Inside The Dark Web** (2014) #Documentary — The web's hidden side and government and commercial surveillance.
 - **Black Mirror** (2011–present) — British anthology series exploring the unsettling effects of technology on society, relationships, privacy, and identity; most episodes tell a standalone story.
 
+[↑ Back to List Categories](#list-categories)
+
 ### Financial Cybercrime, Cryptocurrency-Focused, Crypto Cybersecurity Investigations
 
 - **LifeHack** (2025) — Four teenagers plan a cryptocurrency heist from their bedrooms in this action thriller shown entirely from the perspective of a computer screen.
@@ -184,6 +210,8 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 - **Office Space** (1999) — A comedy built on a "salami slicing" insider fraud.
 - **Prime Risk** (1985) — A scheme to defraud ATMs and attack the Federal Reserve.
 - **Hot Millions** (1968) — An early comedy about computer embezzlement through fake companies.
+
+[↑ Back to List Categories](#list-categories)
 
 ### Hacker Culture
 
@@ -215,6 +243,8 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 - **Hackers** (1995) — a cult classic about young hackers and a corporate conspiracy.
 - **Hackers: Wizards of the Electronic Age** (1985) #Documentary — Early hackers and PC pioneers, including Steve Wozniak.
 
+[↑ Back to List Categories](#list-categories)
+
 ### Hacking Elections
 
 - **Kill Chain: The Cyber War on America’s Elections** (2020) — Documentary following election-security researchers investigating vulnerabilities in voting systems.
@@ -224,13 +254,19 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 - **Hacking Democracy** (2006) — investigators and activists examine voting-machine security and election integrity.
 - **Man of the Year** (2006) — A political comedy in which a voting-machine software fault decides a presidential race.
 
+[↑ Back to List Categories](#list-categories)
+
 ### Hacking the Human Body, Cyborgs
 
 - **I Am Machine** (2025) — story of hacker Len Noe, who implanted microchips and devices into his body, undergoing a futuristic transformation that turns him into something once believed to be physically impossible.
 
+[↑ Back to List Categories](#list-categories)
+
 ### Hacktivism
 
 - **We Are Legion: The Story of the Hacktivists** (2012) #Documentary— hacktivism and Anonymous.
+
+[↑ Back to List Categories](#list-categories)
 
 ### Identity Theft
 
@@ -242,9 +278,13 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 - **The Net** (1995) — identity theft and manipulated digital records.
 - **Paper Man** (1971) — Students invent a fictitious person through a computer glitch; an early take on synthetic identity.
 
+[↑ Back to List Categories](#list-categories)
+
 ### Logic Bombs
 
 - **Reboot** (2012, short film) — a short thriller built around an iPhone and a race against time.
+
+[↑ Back to List Categories](#list-categories)
 
 ### Open Source Intelligence (OSINT), and Amateur Online Investigations
 
@@ -257,20 +297,28 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 - **The Bling Ring** (2013) — Based on the thieves who used online information to find when celebrities were away.
 - **Untraceable** (2008) — An FBI cybercrime agent tracks a killer who livestreams. Graphic.
 
+[↑ Back to List Categories](#list-categories)
+
 ### Pentesting
 
 - **The Matrix Reloaded** (2003) — Sequel to The Matrix, known for Trinity's realistic use of Nmap and an SSH exploit.
 - **Sneakers** (1992) — security testers, deception, and cryptography.
 
+[↑ Back to List Categories](#list-categories)
+
 ### Phishing
 
 - **The Beekeeper** (2024) — When his good-natured landlady loses millions to a phishing scam, retired “Beekeeper” goes on a rampage seeking justice. Less focused on tech, more on violence.
+
+[↑ Back to List Categories](#list-categories)
 
 ### Phreaking
 
 - **Joybubbles** (2026)#Documentary - about Joe Engressia. Born blind, Engressia developed an obsession with the telephone system after discovering he could manipulate it through sound, which ultimately paved the way for phone phreaking and modern hacking culture.
 - **Takedown / Track Down** (2000) — a dramatization of the pursuit of Kevin Mitnick.
 - **Hackers** (1995) — a cult classic about young hackers and a corporate conspiracy.
+
+[↑ Back to List Categories](#list-categories)
 
 ### Pre-texting, Fraud, Scamming, Social Engineering
 
@@ -282,6 +330,8 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 - **Hacker** (2016) — online fraud and identity theft.
 - **Catch Me if You Can** (2002) — Frank Abagnale's impersonation and check fraud; a study in pretexting, though his own account has been widely disputed.
 - **Takedown / Track Down** (2000) — a dramatization of the pursuit of Kevin Mitnick.
+
+[↑ Back to List Categories](#list-categories)
 
 ### Infrastructural Social Engineering, Corporate Data Collection, Data Privacy, Data Brokers
 
@@ -305,6 +355,8 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 - **Disconnect** (2012) — several stories about online privacy, identity, and abuse.
 - **The Social Network** (2010) — the founding of Facebook, with issues around data and intellectual property.
 
+[↑ Back to List Categories](#list-categories)
+
 ### Romance Scams, Social Engineering, Spoofing, Deep-fakes, Catfishing, Online Harassment
 
 - **Super Scam Me** (2026) — The romance scam industry is thrust into the spotlight in this documentary following journalist Mariana Van Zeller as she goes undercover across the United States, all the way to Africa, exposing the dark web networks that turn heartbreak into a lucrative global enterprise.
@@ -320,6 +372,8 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 - **Rise of the Trolls** (2016) #Documentary — Anonymity, trolling and online abuse.
 - **Cyberbully** (2015) — A British TV drama (with Maisie Williams) about a teenager coerced by an anonymous hacker.
 - **Catfish** (2010) — Documentary about an online relationship that raises questions about identity and deception on social media;
+
+[↑ Back to List Categories](#list-categories)
 
 ### Sensitive Data Disclosure, Data Theft, Intellectual Property, Code Theft
 
@@ -344,6 +398,8 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 - **Underground: The Julian Assange Story** (2012) — A drama about Julian Assange's years as a teenage hacker in Melbourne.
 - **WikiRebels** (2010) #Documentary — The origins of WikiLeaks.
 - **Antitrust** (2001) — corporate software, source code, and surveillance.
+
+[↑ Back to List Categories](#list-categories)
 
 ### Surveillance, technology, data
 
@@ -380,6 +436,8 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 - **1984** (1984) — state surveillance and control.
 - **The Conversation** (1974) — surveillance and privacy.
 
+[↑ Back to List Categories](#list-categories)
+
 ### Tech industry and computer culture
 
 - **The Antisocial Network: Memes to Mayhem** (2024) — Documentary about an online community and the way its culture and beliefs developed.
@@ -395,10 +453,15 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 - **Revolution OS** (2001) #Documentary — The free software and open source movements.
 - **Pirates of Silicon Valley** (1999) — The early rivalry between Apple and Microsoft.
 
+[↑ Back to List Categories](#list-categories)
+
 ### War Driving
 
 - **Wardriver** (2026) — a crime thriller about a hacker for hire.
 
-### Videos I am reviewing
-- **no_rollback cyberattack/hacking/malware videos by Cybernews** <https://www.youtube.com/playlist?list=PLa8oKYy_2UcMwZCA5vHL7cN_4Thbht3N1> 
+[↑ Back to List Categories](#list-categories)
 
+### Videos I am reviewing
+- **no_rollback cyberattack/hacking/malware videos by Cybernews** <https://www.youtube.com/playlist?list=PLa8oKYy_2UcMwZCA5vHL7cN_4Thbht3N1>
+
+[↑ Back to List Categories](#list-categories)
