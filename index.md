@@ -8,8 +8,38 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 
 ### List Categories
 
-
-
+- [AI Cyberattacks](#ai-cyberattacks)
+- [AI Risk and Allegory](#ai-risk-and-allegory)
+- [Blue Teams, Digital Forensics, Incident Response (DFIR)](#blue-teams-digital-forensics-incident-response-dfir)
+- [Botnets](#botnets)
+- [Breaches](#breaches)
+- [Cryptography](#cryptography)
+- [Cyberwarfare, State APTs or State-Sanctioned Private APTs, National Security, Greyhats](#cyberwarfare-state-apts-or-state-sanctioned-private-apts-national-security-greyhats)
+- [Data Integrity, Evidence Integrity](#data-integrity-evidence-integrity)
+- [Insider Threats](#insider-threats)
+- [Malware and Ransomware](#malware-and-ransomware)
+- [Critical Infrastructure Cyberattacks](#critical-infrastructure-cyberattacks)
+- [Cyber Espionage](#cyber-espionage)
+- [Dark Web, Bullet-proof Hosting, Dark Web Marketplaces](#dark-web-bullet-proof-hosting-dark-web-marketplaces)
+- [Financial Cybercrime, Cryptocurrency-Focused, Crypto Cybersecurity Investigations](#financial-cybercrime-cryptocurrency-focused-crypto-cybersecurity-investigations)
+- [Hacker Culture](#hacker-culture)
+- [Hacking Elections](#hacking-elections)
+- [Hacking the Human Body, Cyborgs](#hacking-the-human-body-cyborgs)
+- [Hacktivism](#hacktivism)
+- [Identity Theft](#identity-theft)
+- [Logic Bombs](#logic-bombs)
+- [Open Source Intelligence (OSINT), and Amateur Online Investigations](#open-source-intelligence-osint-and-amateur-online-investigations)
+- [Pentesting](#pentesting)
+- [Phishing](#phishing)
+- [Phreaking](#phreaking)
+- [Pre-texting, Fraud, Scamming, Social Engineering](#pre-texting-fraud-scamming-social-engineering)
+- [Infrastructural Social Engineering, Corporate Data Collection, Data Privacy, Data Brokers](#infrastructural-social-engineering-corporate-data-collection-data-privacy-data-brokers)
+- [Romance Scams, Social Engineering, Spoofing, Deep-fakes, Catfishing, Online Harassment](#romance-scams-social-engineering-spoofing-deep-fakes-catfishing-online-harassment)
+- [Sensitive Data Disclosure, Data Theft, Intellectual Property, Code Theft](#sensitive-data-disclosure-data-theft-intellectual-property-code-theft)
+- [Surveillance, technology, data](#surveillance-technology-data)
+- [Tech industry and computer culture](#tech-industry-and-computer-culture)
+- [War Driving](#war-driving)
+- [Videos I am reviewing](#videos-i-am-reviewing)
 
 ### AI Cyberattacks
 
