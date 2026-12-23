@@ -2,7 +2,14 @@
 
 Welcome to the Cybersecurity Movies, TV, and Documentaries List! I have tried to include movies and tv that will help us learn more about real cybersecurity incidents, defenders, attackers, attack types, defensive strategies and controls. Some are more entertaining than informative, but even those that are implausible in the list might give us insights about other things that we do in our daily work. It is inspired by and includes many films in the [Hacker's Movie Guide](https://cybersecurityventures.com/movies-about-cybersecurity-and-hacking/), and it also includes films and tv that my cybersecurity instructors and other students have introduced to me. It also includes various entries I have come across and watched on my own through my own curiosity.
 
-If you know of other cybersecurity films that are informative, that explore real topics in cybersecurity, that describe realistic or real cybersecurity incidents, that highlight real blue or red-teaming, or AI cybersecurity, or that are totally fictional but that use plausibly realistic attacks/defenses and want me to add them, reach out and share the title, year, maybe director or some other info that I can use to independently find it online (no urls/links please)! I'm not going to include any super-far-fetched AI sci-fi action (think Avengers: Age of Ultron, 2015) unless there really is a clear line to real cybersecurity technology, techniques, attacks (for instance, I've included The Matrix, Terminator). For now, please only suggest films in English or that have been subtitled in English.
+Know of a cybersecurity film or show that's missing? I'm looking for informative titles that explore real cybersecurity topics or incidents, show realistic blue or red teaming, or deal with AI security. Fiction counts if the attacks and defenses are plausible. To suggest one, open an issue on this project's [GitHub repository](https://github.com/petermancina/CybersecurityTVandMovies) with the title, year and anything else, such as the director, that will help me find it (no URLs or links, please!). For now, please suggest only titles that are in English or have English subtitles.
+
+With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
+
+### List Categories
+
+
+
 
 ### AI Cyberattacks
 
