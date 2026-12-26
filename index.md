@@ -51,7 +51,6 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 
 ### AI Risk and Allegory
 
-- **The Big Reset 2.0** (2020) #Documentary — DW on the risks and rewards of AI.
 - **We Need to Talk About A.I.** (2020) #Documentary — Where AI is heading, including self-improving systems.
 - **Coded Bias** (2020) #Documentary — Bias in facial recognition and algorithms; relevant to governance.
 - **Do You Trust This Computer?** (2018) #Documentary — The dangers of artificial intelligence.
@@ -330,6 +329,7 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 - **KnowBe4: The Making Of A Unicorn** (2020) #Documentary — A short company profile of security-awareness firm KnowBe4, featuring Kevin Mitnick; promotional in nature.
 - **Irumbu Thirai** (2018) — A soldier goes after cybercriminals who drained his bank account.
 - **Hacker** (2016) — Online fraud and identity theft.
+- **Ex Machina** (2014) — A programmer tests an AI that manipulates him; good for containment and social engineering.
 - **Catch Me if You Can** (2002) — Frank Abagnale's impersonation and check fraud; a study in pretexting, though his own account has been widely disputed.
 - **Takedown / Track Down** (2000) — A dramatization of the pursuit of Kevin Mitnick.
 
