@@ -57,8 +57,6 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 - **Do You Trust This Computer?** (2018) #Documentary — The dangers of artificial intelligence.
 - **Ex Machina** (2014) — A programmer tests an AI that manipulates him; good for containment and social engineering.
 - **Hide and Seek** (1984) — A young programmer's AI spreads to other computers, including a nuclear plant's.
-- **The Terminator** (1984) — A blue-team/red-team allegory, with Skynet as a picture of one possible AI future.
-- **Tron** (1982) — Allegorical rendering of blue-team v. red-team
 - **Colossus: The Forbin Project** (1970) — US and Soviet defense computers link up and take control.
 
 [↑ Back to List Categories](#list-categories)
@@ -213,7 +211,6 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 - **The Crash** (2017) — White-collar criminals are recruited to stop a financial cyberattack.
 - **Firewall** (2006) — A bank security specialist is targeted through his family.
 - **Swordfish** (2001) — A hacker recruited for a high-stakes digital theft.
-- **Office Space** (1999) — A comedy built on a "salami slicing" insider fraud.
 - **Prime Risk** (1985) — A scheme to defraud ATMs and attack the Federal Reserve.
 - **Hot Millions** (1968) — An early comedy about computer embezzlement through fake companies.
 
@@ -258,7 +255,6 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 - **Interference: Democracy at Risk** (2020) #Documentary — Threats to elections, including disinformation.
 - **The Great Hack** (2019) #Documentary — Cambridge Analytica, data, and political influence.
 - **Hacking Democracy** (2006) #Documentary — Investigators and activists examine voting-machine security and election integrity.
-- **Man of the Year** (2006) — A political comedy in which a voting-machine software fault decides a presidential race.
 
 [↑ Back to List Categories](#list-categories)
 
@@ -307,7 +303,6 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 
 ### Pentesting
 
-- **The Matrix Reloaded** (2003) — Sequel to The Matrix, known for Trinity's realistic use of Nmap and an SSH exploit.
 - **Sneakers** (1992) — Security testers, deception, and cryptography.
 
 [↑ Back to List Categories](#list-categories)
@@ -329,6 +324,7 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 ### Pre-texting, Fraud, Scamming, Social Engineering
 
 - **Sweepstakes** (2025) — Directed by Stephen Williams, this film chronicles his stepmother’s experience sending money to what she believed were legitimate sweepstakes and contests, when in fact they were malicious scams carried out by fraudsters preying not only on her but on a wider, already at-risk population: the elderly.
+- **Relay** (2024) - A New York fixer who brokers payoffs between corrupt corporations and the people threatening to expose them takes on a client who needs help to stay alive. Good for SecOps, anonymity, social engineering, data security
 - **Ghuspaithiya** (2024) — An Indian thriller about social-media risks and privacy breaches.
 - **Conned: A True Story** (2023) #Documentary — Several people's experiences of being scammed.
 - **KnowBe4: The Making Of A Unicorn** (2020) #Documentary — A short company profile of security-awareness firm KnowBe4, featuring Kevin Mitnick; promotional in nature.
