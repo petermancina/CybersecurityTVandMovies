@@ -117,6 +117,7 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 - **Zero Days** (2016) #Documentary — Stuxnet and state-sponsored cyber operations.
 - **Cyber War** (2016) #Documentary — How governments build cyber defenses and recruit for cyber conflict.
 - **Backlight: Cyberjihad** (2016) #Documentary — Jihadist recruitment and activity online.
+- **StuxNet: Cyberwar** (2011) #Documentary — Stuxnet and the damage it did to Iran's nuclear program.
 
 [↑ Back to List Categories](#list-categories)
 
@@ -169,7 +170,6 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 - **The Undeclared War** (2022) — (TV show) A British cyberwar thriller about a cyberattack and the people working to respond to it.
 - **The Internet of Everything** (2020) #Documentary — The Internet of Things, from appliances to city infrastructure, and its surveillance risks.
 - **Data Center: The True Cost of the Internet** (2016) #Documentary — Inside the data centers that run the internet; useful for physical security and availability.
-- **StuxNet: Cyberwar** (2011) #Documentary — Stuxnet and the damage it did to Iran's nuclear program.
 
 [↑ Back to List Categories](#list-categories)
 
