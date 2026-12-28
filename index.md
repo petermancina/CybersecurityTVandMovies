@@ -32,6 +32,7 @@ Last Updated: 12/28/2026
 - [Hacktivism](#hacktivism)
 - [Identity Theft, Identity Creation](#identity-theft-identity-creation)
 - [Internet of Things (IoT) Security](#internet-of-things-iot-security)
+- [Linux, Open-Source Software](#linux-open-source-software)
 - [Logic Bombs](#logic-bombs)
 - [Open Source Intelligence (OSINT), and Amateur Online Investigations](#open-source-intelligence-osint-and-amateur-online-investigations)
 - [Passwords, Brute-forcing](#passwords-brute-forcing)
@@ -43,7 +44,6 @@ Last Updated: 12/28/2026
 - [Social Engineering: Romance Scams, Spoofing, Deep-fakes, Catfishing, Online Harassment](#social-engineering-romance-scams-spoofing-deep-fakes-catfishing-online-harassment)
 - [Sensitive Data Disclosure, Data Theft, Intellectual Property, Code Theft](#sensitive-data-disclosure-data-theft-intellectual-property-code-theft)
 - [Surveillance, Spyware, Privacy](#surveillance-spyware-privacy)
-- [Tech industry and computer culture](#tech-industry-and-computer-culture)
 - [War Driving](#war-driving)
 - [Videos I am reviewing](#videos-i-am-reviewing)
 
@@ -287,6 +287,13 @@ Last Updated: 12/28/2026
 
 [↑ Back to List Categories](#list-categories)
 
+### Linux, Open-Source Software
+
+- **The Code** (2001) #Documentary — The first decade of GNU/Linux.
+- **Revolution OS** (2001) #Documentary — The free software and open source movements.
+
+[↑ Back to List Categories](#list-categories)
+
 ### Logic Bombs
 
 - **Reboot** (2012, short film) — A short thriller built around an iPhone and a race against time.
@@ -442,13 +449,6 @@ Last Updated: 12/28/2026
 - **We Live in Public** (2009) #Documentary — Josh Harris's experiments in living under constant online surveillance.
 - **Every Step You Take** (2007) #Documentary — CCTV and surveillance in Britain.
 - **In Ascolto** (2006) — A spy infiltrates a listening station; inspired by NSA mass surveillance.
-
-[↑ Back to List Categories](#list-categories)
-
-### Tech industry and computer culture
-
-- **The Code** (2001) #Documentary — The first decade of GNU/Linux.
-- **Revolution OS** (2001) #Documentary — The free software and open source movements.
 
 [↑ Back to List Categories](#list-categories)
 
