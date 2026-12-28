@@ -6,6 +6,8 @@ Know of a cybersecurity film or show that's missing? I'm looking for informative
 
 With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 
+Last Updated: 12/28/2026
+
 ### List Categories
 
 - [AI Cyberattacks](#ai-cyberattacks)
