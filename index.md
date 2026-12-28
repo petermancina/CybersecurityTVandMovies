@@ -28,6 +28,7 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 - [Hacking the Human Body, Cyborgs](#hacking-the-human-body-cyborgs)
 - [Hacktivism](#hacktivism)
 - [Identity Theft, Identity Creation](#identity-theft-identity-creation)
+- [Internet of Things (IoT) Security](#internet-of-things-iot-security)
 - [Logic Bombs](#logic-bombs)
 - [Open Source Intelligence (OSINT), and Amateur Online Investigations](#open-source-intelligence-osint-and-amateur-online-investigations)
 - [Passwords, Brute-forcing](#passwords-brute-forcing)
@@ -137,6 +138,12 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 - **The Fifth Estate** (2013) — WikiLeaks, leaks, and information ethics.
 - **War on Whistleblowers: Free Press and the National Security State** (2013) #Documentary — Four government employees and contractors who exposed wrongdoing through the press.
 - **Breach** (2007) — The case of Robert Hanssen, the FBI agent who sold secrets to Moscow.
+
+[↑ Back to List Categories](#list-categories)
+
+### Internet of Things (IoT) Security
+
+- **The Internet of Everything** (2020) #Documentary — The Internet of Things, from appliances to city infrastructure, and its surveillance risks.
 
 [↑ Back to List Categories](#list-categories)
 
