@@ -42,7 +42,7 @@ Last Updated: 12/28/2026
 - [Social Engineering: Infrastructural Social Engineering, Corporate Data Collection, Data Privacy, Data Brokers](#social-engineering-infrastructural-social-engineering-corporate-data-collection-data-privacy-data-brokers)
 - [Social Engineering: Romance Scams, Spoofing, Deep-fakes, Catfishing, Online Harassment](#social-engineering-romance-scams-spoofing-deep-fakes-catfishing-online-harassment)
 - [Sensitive Data Disclosure, Data Theft, Intellectual Property, Code Theft](#sensitive-data-disclosure-data-theft-intellectual-property-code-theft)
-- [Surveillance, technology, data](#surveillance-technology-data)
+- [Surveillance, Spyware, Privacy](#surveillance-spyware-privacy)
 - [Tech industry and computer culture](#tech-industry-and-computer-culture)
 - [War Driving](#war-driving)
 - [Videos I am reviewing](#videos-i-am-reviewing)
