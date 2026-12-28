@@ -34,9 +34,9 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 - [Pentesting](#pentesting)
 - [Phishing](#phishing)
 - [Phreaking](#phreaking)
-- [Pre-texting, Fraud, Scamming, Social Engineering](#pre-texting-fraud-scamming-social-engineering)
-- [Infrastructural Social Engineering, Corporate Data Collection, Data Privacy, Data Brokers](#infrastructural-social-engineering-corporate-data-collection-data-privacy-data-brokers)
-- [Romance Scams, Social Engineering, Spoofing, Deep-fakes, Catfishing, Online Harassment](#romance-scams-social-engineering-spoofing-deep-fakes-catfishing-online-harassment)
+- [Social Engineering: Pre-texting, Fraud, Scamming](#social-engineering-pre-texting-fraud-scamming)
+- [Social Engineering: Infrastructural Social Engineering, Corporate Data Collection, Data Privacy, Data Brokers](#social-engineering-infrastructural-social-engineering-corporate-data-collection-data-privacy-data-brokers)
+- [Social Engineering: Romance Scams, Spoofing, Deep-fakes, Catfishing, Online Harassment](#social-engineering-romance-scams-spoofing-deep-fakes-catfishing-online-harassment)
 - [Sensitive Data Disclosure, Data Theft, Intellectual Property, Code Theft](#sensitive-data-disclosure-data-theft-intellectual-property-code-theft)
 - [Surveillance, technology, data](#surveillance-technology-data)
 - [Tech industry and computer culture](#tech-industry-and-computer-culture)
@@ -314,62 +314,6 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 
 [↑ Back to List Categories](#list-categories)
 
-### Pre-texting, Fraud, Scamming, Social Engineering
-
-- **Sweepstakes** (2025) — Directed by Stephen Williams, this film chronicles his stepmother’s experience sending money to what she believed were legitimate sweepstakes and contests, when in fact they were malicious scams carried out by fraudsters preying not only on her but on a wider, already at-risk population: the elderly.
-- **Relay** (2024) - A New York fixer who brokers payoffs between corrupt corporations and the people threatening to expose them takes on a client who needs help to stay alive. Good for SecOps, anonymity, social engineering, data security
-- **Ghuspaithiya** (2024) — An Indian thriller about social-media risks and privacy breaches.
-- **Conned: A True Story** (2023) #Documentary — Several people's experiences of being scammed.
-- **KnowBe4: The Making Of A Unicorn** (2020) #Documentary — A short company profile of security-awareness firm KnowBe4, featuring Kevin Mitnick; promotional in nature.
-- **Irumbu Thirai** (2018) — A soldier goes after cybercriminals who drained his bank account.
-- **Hacker** (2016) — Online fraud and identity theft.
-- **Ex Machina** (2014) — A programmer tests an AI that manipulates him; good for containment and social engineering.
-- **Catch Me if You Can** (2002) — Frank Abagnale's impersonation and check fraud; a study in pretexting, though his own account has been widely disputed.
-- **Takedown / Track Down** (2000) — A dramatization of the pursuit of Kevin Mitnick.
-
-[↑ Back to List Categories](#list-categories)
-
-### Infrastructural Social Engineering, Corporate Data Collection, Data Privacy, Data Brokers
-
-- **CTRL** (2024) — A thriller about an AI assistant given control of a woman's digital life.
-- **The Social Dilemma** (2020) #Documentary — Documentary about social-media platforms, personal data, and the effects of recommendation systems; more tech-and-privacy than hacking.
-- **The Great Hack** (2019) #Documentary — Cambridge Analytica, data, and political influence.
-- **Years and Years** (2019) — A family drama tracing how technology and political change reshape everyday life; more social dystopia than hacking.
-- **HAK\_MTL** (2019) #Documentary — Canadian hackers test tech companies' privacy claims.
-- **Anon** (2018) — A surveillance-heavy near future.
-- **The Creepy Line** (2018) #Documentary — An argument about Google and Facebook's data use and influence; has a clear political slant.
-- **The Circle** (2017) — Corporate data collection and privacy.
-- **Facebook: Cracking the Code** (2017) #Documentary — Facebook's tracking, targeted advertising and false information.
-- **What Makes You Click** (2016) #Documentary — How sites and apps are designed to hold attention and drive spending.
-- **Mapping the Future** (2015) #Documentary — How data gathered online is used to predict behavior.
-- **Open Windows** (2014) — Digital surveillance and online manipulation.
-- **The Human Face of Big Data** (2014) #Documentary — The promise and price of big data.
-- **Terms and Conditions May Apply** (2013) #Documentary — How online services’ terms and data practices affect privacy
-- **In Google We Trust** (2013) #Documentary — How online activity is tracked and recorded.
-- **The Value of Your Personal Data** (2013) #Documentary — Who collects and buys personal data, and how to take back control.
-- **Disconnect** (2012) — Several stories about online privacy, identity, and abuse.
-- **The Social Network** (2010) — The founding of Facebook, with issues around data and intellectual property.
-
-[↑ Back to List Categories](#list-categories)
-
-### Romance Scams, Social Engineering, Spoofing, Deep-fakes, Catfishing, Online Harassment
-
-- **Super Scam Me** (2026) #Documentary — The romance scam industry is thrust into the spotlight in this documentary following journalist Mariana Van Zeller as she goes undercover across the United States, all the way to Africa, exposing the dark web networks that turn heartbreak into a lucrative global enterprise.
-- **Sweet Bobby: My Catfish Nightmare** (2024) #Documentary — Netflix documentary about Kirat Assi, who was deceived for years by her cousin posing as a man named Bobby in an online relationship.
-- **How I Faked My Life With AI** (2024) #Documentary — A filmmaker builds an AI copy of himself; relevant to deepfakes.
-- **The Tinder Swindler** (2022) #Documentary — Women defrauded of large sums by a man posing as a wealthy suitor.
-- **Keedam** (2022) — A cybersecurity expert fights back after being cyberstalked.
-- **The Hater** (2020) — Online manipulation and digital harassment.
-- **Hacked** (2020) — A young woman is targeted by a teenage hacker; cyberstalking.
-- **Childhood 2.0** (2020) #Documentary — Children's online risks, including predators and cyberbullying.
-- **Who You Think I Am** (2019) — A teacher builds a fake Facebook persona; a drama about catfishing.
-- **Cam** (2018) — Online identity and impersonation.
-- **Rise of the Trolls** (2016) #Documentary — Anonymity, trolling and online abuse.
-- **Cyberbully** (2015) — A British TV drama (with Maisie Williams) about a teenager coerced by an anonymous hacker.
-- **Catfish** (2010) #Documentary — Documentary about an online relationship that raises questions about identity and deception on social media;
-
-[↑ Back to List Categories](#list-categories)
-
 ### Sensitive Data Disclosure, Data Theft, Intellectual Property, Code Theft
 
 - **Most Wanted: Teen Hacker** (2025) #Documentary — Documentary series about Finnish hacker Julius Kivimäki (Lizard Squad) convicted of hacking a Finnish psychotherapy provider’s database and stealing patients’ confidential therapy records.
@@ -392,6 +336,62 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 - **Underground: The Julian Assange Story** (2012) — A drama about Julian Assange's years as a teenage hacker in Melbourne.
 - **WikiRebels** (2010) #Documentary — The origins of WikiLeaks.
 - **Antitrust** (2001) — Corporate software, source code, and surveillance.
+
+[↑ Back to List Categories](#list-categories)
+
+### Social Engineering: Pre-texting, Fraud, Scamming
+
+- **Sweepstakes** (2025) — Directed by Stephen Williams, this film chronicles his stepmother’s experience sending money to what she believed were legitimate sweepstakes and contests, when in fact they were malicious scams carried out by fraudsters preying not only on her but on a wider, already at-risk population: the elderly.
+- **Relay** (2024) - A New York fixer who brokers payoffs between corrupt corporations and the people threatening to expose them takes on a client who needs help to stay alive. Good for SecOps, anonymity, social engineering, data security
+- **Ghuspaithiya** (2024) — An Indian thriller about social-media risks and privacy breaches.
+- **Conned: A True Story** (2023) #Documentary — Several people's experiences of being scammed.
+- **KnowBe4: The Making Of A Unicorn** (2020) #Documentary — A short company profile of security-awareness firm KnowBe4, featuring Kevin Mitnick; promotional in nature.
+- **Irumbu Thirai** (2018) — A soldier goes after cybercriminals who drained his bank account.
+- **Hacker** (2016) — Online fraud and identity theft.
+- **Ex Machina** (2014) — A programmer tests an AI that manipulates him; good for containment and social engineering.
+- **Catch Me if You Can** (2002) — Frank Abagnale's impersonation and check fraud; a study in pretexting, though his own account has been widely disputed.
+- **Takedown / Track Down** (2000) — A dramatization of the pursuit of Kevin Mitnick.
+
+[↑ Back to List Categories](#list-categories)
+
+### Social Engineering: Infrastructural Social Engineering, Corporate Data Collection, Data Privacy, Data Brokers
+
+- **CTRL** (2024) — A thriller about an AI assistant given control of a woman's digital life.
+- **The Social Dilemma** (2020) #Documentary — Documentary about social-media platforms, personal data, and the effects of recommendation systems; more tech-and-privacy than hacking.
+- **The Great Hack** (2019) #Documentary — Cambridge Analytica, data, and political influence.
+- **Years and Years** (2019) — A family drama tracing how technology and political change reshape everyday life; more social dystopia than hacking.
+- **HAK\_MTL** (2019) #Documentary — Canadian hackers test tech companies' privacy claims.
+- **Anon** (2018) — A surveillance-heavy near future.
+- **The Creepy Line** (2018) #Documentary — An argument about Google and Facebook's data use and influence; has a clear political slant.
+- **The Circle** (2017) — Corporate data collection and privacy.
+- **Facebook: Cracking the Code** (2017) #Documentary — Facebook's tracking, targeted advertising and false information.
+- **What Makes You Click** (2016) #Documentary — How sites and apps are designed to hold attention and drive spending.
+- **Mapping the Future** (2015) #Documentary — How data gathered online is used to predict behavior.
+- **Open Windows** (2014) — Digital surveillance and online manipulation.
+- **The Human Face of Big Data** (2014) #Documentary — The promise and price of big data.
+- **Terms and Conditions May Apply** (2013) #Documentary — How online services’ terms and data practices affect privacy
+- **In Google We Trust** (2013) #Documentary — How online activity is tracked and recorded.
+- **The Value of Your Personal Data** (2013) #Documentary — Who collects and buys personal data, and how to take back control.
+- **Disconnect** (2012) — Several stories about online privacy, identity, and abuse.
+- **The Social Network** (2010) — The founding of Facebook, with issues around data and intellectual property.
+
+[↑ Back to List Categories](#list-categories)
+
+### Social Engineering: Romance Scams, Spoofing, Deep-fakes, Catfishing, Online Harassment
+
+- **Super Scam Me** (2026) #Documentary — The romance scam industry is thrust into the spotlight in this documentary following journalist Mariana Van Zeller as she goes undercover across the United States, all the way to Africa, exposing the dark web networks that turn heartbreak into a lucrative global enterprise.
+- **Sweet Bobby: My Catfish Nightmare** (2024) #Documentary — Netflix documentary about Kirat Assi, who was deceived for years by her cousin posing as a man named Bobby in an online relationship.
+- **How I Faked My Life With AI** (2024) #Documentary — A filmmaker builds an AI copy of himself; relevant to deepfakes.
+- **The Tinder Swindler** (2022) #Documentary — Women defrauded of large sums by a man posing as a wealthy suitor.
+- **Keedam** (2022) — A cybersecurity expert fights back after being cyberstalked.
+- **The Hater** (2020) — Online manipulation and digital harassment.
+- **Hacked** (2020) — A young woman is targeted by a teenage hacker; cyberstalking.
+- **Childhood 2.0** (2020) #Documentary — Children's online risks, including predators and cyberbullying.
+- **Who You Think I Am** (2019) — A teacher builds a fake Facebook persona; a drama about catfishing.
+- **Cam** (2018) — Online identity and impersonation.
+- **Rise of the Trolls** (2016) #Documentary — Anonymity, trolling and online abuse.
+- **Cyberbully** (2015) — A British TV drama (with Maisie Williams) about a teenager coerced by an anonymous hacker.
+- **Catfish** (2010) #Documentary — Documentary about an online relationship that raises questions about identity and deception on social media;
 
 [↑ Back to List Categories](#list-categories)
 
