@@ -30,6 +30,7 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 - [Identity Theft, Identity Creation](#identity-theft-identity-creation)
 - [Logic Bombs](#logic-bombs)
 - [Open Source Intelligence (OSINT), and Amateur Online Investigations](#open-source-intelligence-osint-and-amateur-online-investigations)
+- [Passwords, Brute-forcing](#passwords-brute-forcing)
 - [Pentesting](#pentesting)
 - [Phishing](#phishing)
 - [Phreaking](#phreaking)
@@ -262,9 +263,7 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 ### Identity Theft, Identity Creation
 
 - **Logout** (2025) — An influencer who is just shy of 10 million social media followers finds himself in a scary situation when a stalker-like superfan steals his phone, putting not only his personal information at risk, but also his career and livelihood.
-- **Password** (2019) — A police officer hunts a criminal who wrecks lives by breaking passwords.
 - **Hacker** (2016) — Online fraud and identity theft.
-- **The Net 2.0** (2006) — A systems analyst finds her identity stolen on arriving in Istanbul.
 - **Identity Theft** (2004) — A TV movie based on Michelle Brown's identity-theft ordeal.
 - **Paper Man** (1971) — Students invent a fictitious person through a computer glitch; an early take on synthetic identity.
 
@@ -286,6 +285,12 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 - **Big Data: The Shell Investigation** (2013) #Documentary — Journalists use open sources such as LinkedIn to investigate Shell's dealings with Iran.
 - **The Bling Ring** (2013) — Based on the thieves who used online information to find when celebrities were away.
 - **Untraceable** (2008) — An FBI cybercrime agent tracks a killer who livestreams. Graphic.
+
+[↑ Back to List Categories](#list-categories)
+
+### Passwords, Brute-forcing
+
+- **Password** (2019) — A police officer hunts a criminal who wrecks lives by breaking passwords.
 
 [↑ Back to List Categories](#list-categories)
 
