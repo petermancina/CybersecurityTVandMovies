@@ -196,6 +196,7 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 - **Dark Net** (2016) #Documentary — An anthology docuseries about technology’s darker corners, including privacy, online identity, and cybercrime.
 - **Down the Deep, Dark Web** (2016) #Documentary — The darknet through crypto-anarchists, cypherpunks and hackers.
 - **Deep Web** (2015) #Documentary — The Silk Road case and the debate around online anonymity.
+- **Mr. Robot** (2015–2019) — a cybersecurity engineer gets drawn into a campaign against a powerful corporation. Cybersecurity professionals advised on the technical aspects of all the hacks.
 - **Inside The Dark Web** (2014) #Documentary — The web's hidden side and government and commercial surveillance.
 - **Black Mirror** (2011–present) — British anthology series exploring the unsettling effects of technology on society, relationships, privacy, and identity; most episodes tell a standalone story.
 
@@ -213,6 +214,7 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 - **Cryptopia: Bitcoin, Blockchains, And The Future Of The Internet** (2021) #Documentary — Cryptocurrency, blockchains and the disputes around them.
 - **King of Crime** (2018) — A British crime boss moves his empire online.
 - **The Crash** (2017) — White-collar criminals are recruited to stop a financial cyberattack.
+- **Mr. Robot** (2015–2019) — a cybersecurity engineer gets drawn into a campaign against a powerful corporation. Cybersecurity professionals advised on the technical aspects of all the hacks.
 - **Firewall** (2006) — A bank security specialist is targeted through his family.
 - **Swordfish** (2001) — A hacker recruited for a high-stakes digital theft.
 - **Prime Risk** (1985) — A scheme to defraud ATMs and attack the Federal Reserve.
