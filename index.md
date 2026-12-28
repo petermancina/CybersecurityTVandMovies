@@ -27,7 +27,7 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 - [Hacking Elections](#hacking-elections)
 - [Hacking the Human Body, Cyborgs](#hacking-the-human-body-cyborgs)
 - [Hacktivism](#hacktivism)
-- [Identity Theft](#identity-theft)
+- [Identity Theft, Identity Creation](#identity-theft)
 - [Logic Bombs](#logic-bombs)
 - [Open Source Intelligence (OSINT), and Amateur Online Investigations](#open-source-intelligence-osint-and-amateur-online-investigations)
 - [Pentesting](#pentesting)
@@ -45,7 +45,7 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 ### AI Cyberattacks
 
 - **Instadocs: AI Gone Wild** (2026) #Documentary — On the summer 2026 Hugging Face attack
-- **Whisper Breach** (2025) — A former cyber warfare specialist and an ex-Navy SEAL investigate an artificial intelligence operation, uncovering a truth they once thought to be impossible.
+- **Cyber Heist** (2023) — A security engineer's AI program threatens networks across Hong Kong.
 
 [↑ Back to List Categories](#list-categories)
 
@@ -55,8 +55,6 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 - **Coded Bias** (2020) #Documentary — Bias in facial recognition and algorithms; relevant to governance.
 - **Do You Trust This Computer?** (2018) #Documentary — The dangers of artificial intelligence.
 - **Ex Machina** (2014) — A programmer tests an AI that manipulates him; good for containment and social engineering.
-- **Hide and Seek** (1984) — A young programmer's AI spreads to other computers, including a nuclear plant's.
-- **Colossus: The Forbin Project** (1970) — US and Soviet defense computers link up and take control.
 
 [↑ Back to List Categories](#list-categories)
 
@@ -76,8 +74,6 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 - **Cyber Crime** (2019) #Documentary — Cybercrime experts on what attacks cost businesses and people.
 - **The Defenders** (2018) #Documentary — Follows cybersecurity professionals responding to major attacks, including incidents involving the London Olympics, *The New York Times*, Sony Pictures, and San Francisco’s transit system.
 - **Dark Web: Fighting Cybercrime** (2018) #Documentary — The security industry and AI-assisted defense against attackers.
-- **CSI: Cyber** (2015–2016) — Procedural cases involving cybercrime and digital forensics; more case-of-the-week than realistic technical drama.
-- **NetForce** (1999) — A TV movie about an FBI unit defending the internet after a browser flaw lets an attacker take control.
 
 [↑ Back to List Categories](#list-categories)
 
@@ -118,10 +114,6 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 - **Zero Days** (2016) #Documentary — Stuxnet and state-sponsored cyber operations.
 - **Cyber War** (2016) #Documentary — How governments build cyber defenses and recruit for cyber conflict.
 - **Backlight: Cyberjihad** (2016) #Documentary — Jihadist recruitment and activity online.
-- **Blackhat** (2015) — A cross-border cybercrime investigation.
-- **WarGames: The Dead Code** (2008) — Sequel involving a cyberattack simulator.
-- **Terminal Entry** (1987) — Picking up where War Games left off, this film tells the story of a group of high school students who unknowingly hack into the network of a dangerous terrorist organization under the impression they’re simply playing a game
-- **WarGames** (1983) — A teenager accesses a military computer.
 
 [↑ Back to List Categories](#list-categories)
 
@@ -163,13 +155,11 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 - **The Internet of Everything** (2020) #Documentary — The Internet of Things, from appliances to city infrastructure, and its surveillance risks.
 - **Data Center: The True Cost of the Internet** (2016) #Documentary — Inside the data centers that run the internet; useful for physical security and availability.
 - **StuxNet: Cyberwar** (2011) #Documentary — Stuxnet and the damage it did to Iran's nuclear program.
-- **Live Free or Die Hard** (2007) — An action film, but its plot is a staged attack on traffic, financial and utility systems; dramatized, not realistic.
 
 [↑ Back to List Categories](#list-categories)
 
 ### Cyber Espionage
 
-- **The Amateur** (2025) — Starring Rami Malek, a CIA analyst and hacker whose life is thrust into chaos after his wife is murdered.
 - **Tehran** (2020–present) — (TV show) Israeli spy thriller following Tamar Rabinyan, a Mossad agent and computer hacker who goes undercover in Tehran.
 - **Unit 8200** (2017) #Documentary — Israel's signals-intelligence Unit 8200 and how it trains its people.
 - **23** (1998) — German drama based on Karl Koch, who hacked military and government systems and sold to the KGB.
@@ -269,14 +259,13 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 
 [↑ Back to List Categories](#list-categories)
 
-### Identity Theft
+### Identity Theft, Identity Creation
 
 - **Logout** (2025) — An influencer who is just shy of 10 million social media followers finds himself in a scary situation when a stalker-like superfan steals his phone, putting not only his personal information at risk, but also his career and livelihood.
 - **Password** (2019) — A police officer hunts a criminal who wrecks lives by breaking passwords.
 - **Hacker** (2016) — Online fraud and identity theft.
 - **The Net 2.0** (2006) — A systems analyst finds her identity stolen on arriving in Istanbul.
 - **Identity Theft** (2004) — A TV movie based on Michelle Brown's identity-theft ordeal.
-- **The Net** (1995) — Identity theft and manipulated digital records.
 - **Paper Man** (1971) — Students invent a fictitious person through a computer glitch; an early take on synthetic identity.
 
 [↑ Back to List Categories](#list-categories)
@@ -308,7 +297,7 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 
 ### Phishing
 
-- **The Beekeeper** (2024) — When his good-natured landlady loses millions to a phishing scam, retired “Beekeeper” goes on a rampage seeking justice. Less focused on tech, more on violence.
+- **Who Am I: No System Is Safe** (2014) — A German thriller that includes phishing and other social-engineering tactics. It’s stylized, but useful for discussing how attackers exploit trust rather than relying only on technical exploits.
 
 [↑ Back to List Categories](#list-categories)
 
@@ -337,7 +326,6 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 
 ### Infrastructural Social Engineering, Corporate Data Collection, Data Privacy, Data Brokers
 
-- **The Audacity** (2026–present) — TV-series — AMC dark comedy-drama about Silicon Valley’s tech elite, the exploitation of personal data, a depressed AI chat assistant, and a Palantir-like company at the center. Hilarious.
 - **CTRL** (2024) — A thriller about an AI assistant given control of a woman's digital life.
 - **The Social Dilemma** (2020) #Documentary — Documentary about social-media platforms, personal data, and the effects of recommendation systems; more tech-and-privacy than hacking.
 - **The Great Hack** (2019) #Documentary — Cambridge Analytica, data, and political influence.
@@ -380,7 +368,6 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 ### Sensitive Data Disclosure, Data Theft, Intellectual Property, Code Theft
 
 - **Most Wanted: Teen Hacker** (2025) #Documentary — Documentary series about Finnish hacker Julius Kivimäki (Lizard Squad) convicted of hacking a Finnish psychotherapy provider’s database and stealing patients’ confidential therapy records.
-- **The Billion Dollar Code** (2021) — German dramatized miniseries about artists and programmers who develop a digital-mapping technology and later challenge Google over it.
 - **Julian Assange: Revolution Now** (2020) #Documentary — Assange's path from coder to defendant.
 - **Enemies of the State** (2020) #Documentary — Matt DeHart, who said he held documents alleging CIA misconduct.
 - **Hero or Villain? The Prosecution of Julian Assange** (2019) #Documentary — An ABC Four Corners investigation of Assange.
@@ -392,7 +379,7 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 - **Digitale Dissidenten** (2015) #Documentary — What whistleblowers, including Snowden, Binney and Drake, paid for speaking out.
 - **Terminal F/Chasing Edward Snowden** (2015) #Documentary — Why Edward Snowden leaked, and his flight to Hong Kong and Russia.
 - **Citizenfour** (2014) #Documentary — Edward Snowden and the journalists involved in the surveillance disclosures; focused on privacy, surveillance, and source security
-- **Who Am I: No System Is Safe** (2014) — German hacker culture and cybercrime.
+- **Who Am I: No System Is Safe** (2014) — German hacker culture and cybercrime, phishing, social engineering.
 - **The Internet’s Own Boy: The Story of Aaron Swartz** (2014) #Documentary — Programmer and information activist Aaron Swartz.
 - **The Fifth Estate** (2013) — WikiLeaks, leaks, and information ethics.
 - **The Assange Agenda: Surveillance, Democracy and You** (2013) #Documentary — Assange on government surveillance and democracy.
@@ -430,30 +417,15 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 - **Person of Interest** (2011–2016) — Surveillance software, mass data, and the question of who gets to use predictive technology. It grows from a crime procedural into a bigger techno-thriller.
 - **Black Mirror** (2011–present) — British anthology series exploring the unsettling effects of technology on society, relationships, privacy, and identity; most episodes tell a standalone story.
 - **We Live in Public** (2009) #Documentary — Josh Harris's experiments in living under constant online surveillance.
-- **Eagle Eye** (2008) — Surveillance and automated systems.
 - **Every Step You Take** (2007) #Documentary — CCTV and surveillance in Britain.
 - **In Ascolto** (2006) — A spy infiltrates a listening station; inspired by NSA mass surveillance.
-- **The Matrix** (1999) — Simulated reality and resistance, with hacking as part of its cyberpunk world.
-- **Enemy of the State** (1998) — Surveillance technology and government power
-- **1984** (1984) — State surveillance and control.
-- **The Conversation** (1974) — Surveillance and privacy.
 
 [↑ Back to List Categories](#list-categories)
 
 ### Tech industry and computer culture
 
-- **The Antisocial Network: Memes to Mayhem** (2024) #Documentary — Documentary about an online community and the way its culture and beliefs developed.
-- **General Magic** (2018) #Documentary — General Magic and the forerunner of the smartphone.
-- **Lo and Behold: Reveries of the Connected World** (2016) #Documentary — Werner Herzog on the connected world.
-- **Silicon Cowboys** (2016) #Documentary — The founding of Compaq.
-- **Cybertopia: Dreams of Silicon Valley** (2015) #Documentary — Silicon Valley and the digital future.
-- **Jobs vs. Gates: The Hippie and The Nerd** (2015) #Documentary — Steve Jobs, Bill Gates and their rivalry.
-- **Halt and Catch Fire** (2014–2017) — A character-driven drama about the personal-computer and internet eras. More about building technology and the people behind it.
-- **Silicon Valley** (2014–2019) — A comedy about startup culture, software, and tech-industry absurdities, with occasional security-related plots.
-- **The IT Crowd** (2006–2013) — British workplace comedy about an IT support team.
 - **The Code** (2001) #Documentary — The first decade of GNU/Linux.
 - **Revolution OS** (2001) #Documentary — The free software and open source movements.
-- **Pirates of Silicon Valley** (1999) — The early rivalry between Apple and Microsoft.
 
 [↑ Back to List Categories](#list-categories)
 
