@@ -413,7 +413,7 @@ Last Updated: 12/28/2026
 
 [↑ Back to List Categories](#list-categories)
 
-### Surveillance, technology, data
+### Surveillance, Spyware, Privacy
 
 - **Surveilled** (2024) #Documentary — Ronan Farrow on the commercial spyware industry.
 - **Unlocked** (2023) — A man uses a lost phone to install spyware and stalk its owner.
