@@ -27,7 +27,7 @@ With that all said, pick your poison, grab a bucket of popcorn, and let 'er rip!
 - [Hacking Elections](#hacking-elections)
 - [Hacking the Human Body, Cyborgs](#hacking-the-human-body-cyborgs)
 - [Hacktivism](#hacktivism)
-- [Identity Theft, Identity Creation](#identity-theft)
+- [Identity Theft, Identity Creation](#identity-theft-identity-creation)
 - [Logic Bombs](#logic-bombs)
 - [Open Source Intelligence (OSINT), and Amateur Online Investigations](#open-source-intelligence-osint-and-amateur-online-investigations)
 - [Pentesting](#pentesting)
