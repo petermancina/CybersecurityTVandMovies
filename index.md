@@ -106,7 +106,8 @@ Last Updated: 12/28/2026
 - **The Perfect Weapon** (2020) #Documentary — Documentary about cyber conflict and how governments use hacking and digital operations against one another.
 - **Inside the Russian Info War Machine** (2018) #Documentary — Russian trolls, hackers and information warfare.
 - **Zero Days** (2016) #Documentary — Stuxnet and state-sponsored cyber operations.
-- **Cyber War** (2016) #Documentary — How governments build cyber defenses and recruit for cyber conflict.
+- **Cyber War** (2016) #Documentary — Film directed by Linton Besser. How governments build cyber defenses and recruit for cyber conflict.
+- **Cyberwar** (2016) #Documentary — VICE TV series, Ben Makuch travels the world to meet with hackers, government officials, and dissidents to investigate the ecosystem of cyberwarfare. 
 - **Backlight: Cyberjihad** (2016) #Documentary — Jihadist recruitment and activity online.
 - **StuxNet: Cyberwar** (2011) #Documentary — Stuxnet and the damage it did to Iran's nuclear program.
 
