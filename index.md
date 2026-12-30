@@ -38,6 +38,7 @@ Last Updated: 12/28/2026
 - [Pentesting](#pentesting)
 - [Phishing](#phishing)
 - [Phreaking](#phreaking)
+- [Python](#python)
 - [Social Engineering: Pre-texting, Fraud, Scamming](#social-engineering-pre-texting-fraud-scamming)
 - [Social Engineering: Infrastructural Social Engineering, Corporate Data Collection, Data Privacy, Data Brokers](#social-engineering-infrastructural-social-engineering-corporate-data-collection-data-privacy-data-brokers)
 - [Social Engineering: Romance Scams, Spoofing, Deep-fakes, Catfishing, Online Harassment](#social-engineering-romance-scams-spoofing-deep-fakes-catfishing-online-harassment)
@@ -326,6 +327,12 @@ Last Updated: 12/28/2026
 - **Joybubbles** (2026) #Documentary — About Joe Engressia. Born blind, Engressia developed an obsession with the telephone system after discovering he could manipulate it through sound, which ultimately paved the way for phone phreaking and modern hacking culture.
 - **Takedown / Track Down** (2000) — A dramatization of the pursuit of Kevin Mitnick.
 - **Hackers** (1995) — A cult classic about young hackers and a corporate conspiracy.
+
+[↑ Back to List Categories](#list-categories)
+
+### Python
+
+- **Python: The Documentary** (2025) #Documentary - The story of Python and how it took over the world.
 
 [↑ Back to List Categories](#list-categories)
 
