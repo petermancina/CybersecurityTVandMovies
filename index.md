@@ -198,6 +198,7 @@ Last Updated: 12/28/2026
 
 - **LifeHack** (2025) — Four teenagers plan a cryptocurrency heist from their bedrooms in this action thriller shown entirely from the perspective of a computer screen.
 - **Bitconned** (2024) #Documentary — Netflix documentary about the Centra Tech cryptocurrency investment scam.
+- **Cyber Heist** (2023) — A security engineer's AI program threatens networks across Hong Kong.
 - **Biggest Heist Ever** (2024) #Documentary — About crypto heist of Ilya Lichtenstein and FBI tracking of his crypto-laundering
 - **Money Electric: The Bitcoin Mystery** (2024) #Documentary — An HBO investigation into who created Bitcoin; its conclusion is disputed.
 - **Billion Dollar Heist** (2023) #Documentary — A feature documentary about the attempted $1 billion theft from Bangladesh Bank in 2016, including the money that was successfully stolen.
