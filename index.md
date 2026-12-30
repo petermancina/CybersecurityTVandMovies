@@ -19,8 +19,6 @@ Last Updated: 12/28/2026
 - [Cyberwarfare, State APTs or State-Sanctioned Private APTs, National Security, Greyhats](#cyberwarfare-state-apts-or-state-sanctioned-private-apts-national-security-greyhats)
 - [Data Center Security](#data-center-security)
 - [Data Integrity, Evidence Integrity](#data-integrity-evidence-integrity)
-- [Insider Threats](#insider-threats)
-- [Malware and Ransomware](#malware-and-ransomware)
 - [Critical Infrastructure Cyberattacks](#critical-infrastructure-cyberattacks)
 - [Cyber Espionage](#cyber-espionage)
 - [Dark Web, Bullet-proof Hosting, Dark Web Marketplaces](#dark-web-bullet-proof-hosting-dark-web-marketplaces)
@@ -30,9 +28,11 @@ Last Updated: 12/28/2026
 - [Hacking the Human Body, Cyborgs](#hacking-the-human-body-cyborgs)
 - [Hacktivism](#hacktivism)
 - [Identity Theft, Identity Creation](#identity-theft-identity-creation)
+- [Insider Threats](#insider-threats)
 - [Internet of Things (IoT) Security](#internet-of-things-iot-security)
 - [Linux, Open-Source Software](#linux-open-source-software)
 - [Logic Bombs](#logic-bombs)
+- [Malware and Ransomware](#malware-and-ransomware)
 - [Open Source Intelligence (OSINT), and Amateur Online Investigations](#open-source-intelligence-osint-and-amateur-online-investigations)
 - [Passwords, Brute-forcing](#passwords-brute-forcing)
 - [Pentesting](#pentesting)
@@ -108,7 +108,7 @@ Last Updated: 12/28/2026
 - **Inside the Russian Info War Machine** (2018) #Documentary — Russian trolls, hackers and information warfare.
 - **Zero Days** (2016) #Documentary — Stuxnet and state-sponsored cyber operations.
 - **Cyber War** (2016) #Documentary — Film directed by Linton Besser. How governments build cyber defenses and recruit for cyber conflict.
-- **Cyberwar** (2016) #Documentary — (episode 1: Stuxnet) VICE TV series, Ben Makuch travels the world to meet with hackers, government officials, and dissidents to investigate the ecosystem of cyberwarfare. 
+- **Cyberwar** (2016) #Documentary — (S1:E1: Stuxnet) VICE TV series, Ben Makuch travels the world to meet with hackers, government officials, and dissidents to investigate the ecosystem of cyberwarfare. 
 - **Backlight: Cyberjihad** (2016) #Documentary — Jihadist recruitment and activity online.
 - **StuxNet: Cyberwar** (2011) #Documentary — Stuxnet and the damage it did to Iran's nuclear program.
 
@@ -127,35 +127,6 @@ Last Updated: 12/28/2026
 
 [↑ Back to List Categories](#list-categories)
 
-### Insider Threats
-
-- **Black Bag** (2025) — A spy thriller about a mole hunt after a dangerous piece of software goes missing.
-- **Reality** (2023) — Dramatizes the FBI questioning of Reality Winner over a leaked classified report, using the transcript.
-- **Official Secrets** (2019) — Katharine Gun leaks a memo about a US spying request before the Iraq War.
-- **Snowden** (2016) — Dramatized biographical thriller about Edward Snowden and the mass-surveillance disclosures.
-- **I.T.** (2016) — A contract IT consultant abuses his access to a client's smart home and network; useful for third-party risk.
-- **Mr. Robot** (2015–2019) — The standout hacker drama: a cybersecurity engineer gets drawn into a campaign against a powerful corporation. Cybersecurity professionals advised on the technical aspects of all the hacks.
-- **Citizenfour** (2014) #Documentary — Edward Snowden and the journalists involved in the surveillance disclosures; focused on privacy, surveillance, and source security
-- **The Fifth Estate** (2013) — WikiLeaks, leaks, and information ethics.
-- **War on Whistleblowers: Free Press and the National Security State** (2013) #Documentary — Four government employees and contractors who exposed wrongdoing through the press.
-- **Breach** (2007) — The case of Robert Hanssen, the FBI agent who sold secrets to Moscow.
-
-[↑ Back to List Categories](#list-categories)
-
-### Internet of Things (IoT) Security
-
-- **The Internet of Everything** (2020) #Documentary — The Internet of Things, from appliances to city infrastructure, and its surveillance risks.
-
-[↑ Back to List Categories](#list-categories)
-
-### Malware and Ransomware
-
-- **WANNACRY: Earth’s Deadliest \[Computer\] Virus** (2021) #Documentary — How the WannaCry ransomware worm spread.
-- **MY.DOOM: Earth’s Deadliest \[Computer\] Virus** (2021) #Documentary — The MyDoom email worm and why white-hat defenders matter.
-- **WannaCry: The Marcus Hutchins Story** (2019) #Documentary — Marcus Hutchins, who stopped WannaCry and was later arrested over banking malware.
-
-[↑ Back to List Categories](#list-categories)
-
 ### Critical Infrastructure Cyberattacks
 
 - **Leave the World Behind** (2023) — Follows a family on vacation who are interrupted by the unprecedented arrival of two strangers seeking refuge from a mysterious nation-wide cyber incident.
@@ -163,6 +134,7 @@ Last Updated: 12/28/2026
 - **The Undeclared War** (2022) — (TV show) A British cyberwar thriller about a cyberattack and the people working to respond to it.
 - **The Internet of Everything** (2020) #Documentary — The Internet of Things, from appliances to city infrastructure, and its surveillance risks.
 - **Data Center: The True Cost of the Internet** (2016) #Documentary — Inside the data centers that run the internet; useful for physical security and availability.
+- **Cyberwar** (2016) #Documentary — (S1:E2: Hacking the Infrastructure) VICE TV series, Ben Makuch travels the world to meet with hackers, government officials, and dissidents to investigate the ecosystem of cyberwarfare. 
 
 [↑ Back to List Categories](#list-categories)
 
@@ -278,6 +250,27 @@ Last Updated: 12/28/2026
 
 [↑ Back to List Categories](#list-categories)
 
+### Insider Threats
+
+- **Black Bag** (2025) — A spy thriller about a mole hunt after a dangerous piece of software goes missing.
+- **Reality** (2023) — Dramatizes the FBI questioning of Reality Winner over a leaked classified report, using the transcript.
+- **Official Secrets** (2019) — Katharine Gun leaks a memo about a US spying request before the Iraq War.
+- **Snowden** (2016) — Dramatized biographical thriller about Edward Snowden and the mass-surveillance disclosures.
+- **I.T.** (2016) — A contract IT consultant abuses his access to a client's smart home and network; useful for third-party risk.
+- **Mr. Robot** (2015–2019) — The standout hacker drama: a cybersecurity engineer gets drawn into a campaign against a powerful corporation. Cybersecurity professionals advised on the technical aspects of all the hacks.
+- **Citizenfour** (2014) #Documentary — Edward Snowden and the journalists involved in the surveillance disclosures; focused on privacy, surveillance, and source security
+- **The Fifth Estate** (2013) — WikiLeaks, leaks, and information ethics.
+- **War on Whistleblowers: Free Press and the National Security State** (2013) #Documentary — Four government employees and contractors who exposed wrongdoing through the press.
+- **Breach** (2007) — The case of Robert Hanssen, the FBI agent who sold secrets to Moscow.
+
+[↑ Back to List Categories](#list-categories)
+
+### Internet of Things (IoT) Security
+
+- **The Internet of Everything** (2020) #Documentary — The Internet of Things, from appliances to city infrastructure, and its surveillance risks.
+
+[↑ Back to List Categories](#list-categories)
+
 ### Linux, Open-Source Software
 
 - **The Code** (2001) #Documentary — The first decade of GNU/Linux.
@@ -288,6 +281,14 @@ Last Updated: 12/28/2026
 ### Logic Bombs
 
 - **Reboot** (2012, short film) — A short thriller built around an iPhone and a race against time.
+
+[↑ Back to List Categories](#list-categories)
+
+### Malware and Ransomware
+
+- **WANNACRY: Earth’s Deadliest \[Computer\] Virus** (2021) #Documentary — How the WannaCry ransomware worm spread.
+- **MY.DOOM: Earth’s Deadliest \[Computer\] Virus** (2021) #Documentary — The MyDoom email worm and why white-hat defenders matter.
+- **WannaCry: The Marcus Hutchins Story** (2019) #Documentary — Marcus Hutchins, who stopped WannaCry and was later arrested over banking malware.
 
 [↑ Back to List Categories](#list-categories)
 
