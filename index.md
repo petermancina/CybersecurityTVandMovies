@@ -50,7 +50,7 @@ Last Updated: 12/28/2026
 
 ### AI Cyberattacks
 
-- **Instadocs: AI Gone Wild** (2026) #Documentary — On the summer 2026 Hugging Face attack
+- **Instadocs: AI Gone Wild** (2026) #Documentary — On the summer 2026 OpenAI agent swarm attack on Hugging Face
 
 [↑ Back to List Categories](#list-categories)
 
