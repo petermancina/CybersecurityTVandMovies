@@ -11,7 +11,6 @@ Last Updated: 12/28/2026
 ### List Categories
 
 - [AI Cyberattacks](#ai-cyberattacks)
-- [AI Risk and Allegory](#ai-risk-and-allegory)
 - [Availability, Government Internet Shutdowns](#availability-government-internet-shutdowns)
 - [Blue Teams, Digital Forensics, Incident Response (DFIR)](#blue-teams-digital-forensics-incident-response-dfir)
 - [Botnets](#botnets)
@@ -51,15 +50,6 @@ Last Updated: 12/28/2026
 
 - **Instadocs: AI Gone Wild** (2026) #Documentary — On the summer 2026 Hugging Face attack
 - **Cyber Heist** (2023) — A security engineer's AI program threatens networks across Hong Kong.
-
-[↑ Back to List Categories](#list-categories)
-
-### AI Risk and Allegory
-
-- **We Need to Talk About A.I.** (2020) #Documentary — Where AI is heading, including self-improving systems.
-- **Coded Bias** (2020) #Documentary — Bias in facial recognition and algorithms; relevant to governance.
-- **Do You Trust This Computer?** (2018) #Documentary — The dangers of artificial intelligence.
-- **Ex Machina** (2014) — A programmer tests an AI that manipulates him; good for containment and social engineering.
 
 [↑ Back to List Categories](#list-categories)
 
