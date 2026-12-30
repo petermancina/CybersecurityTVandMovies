@@ -45,6 +45,7 @@ Last Updated: 12/28/2026
 - [Sensitive Data Disclosure, Data Theft, Intellectual Property, Code Theft](#sensitive-data-disclosure-data-theft-intellectual-property-code-theft)
 - [Surveillance, Spyware, Privacy](#surveillance-spyware-privacy)
 - [War Driving](#war-driving)
+- [Zero Day Exploits](#zero-day-exploits)
 - [Videos I am reviewing](#videos-i-am-reviewing)
 
 ### AI Cyberattacks
@@ -455,6 +456,15 @@ Last Updated: 12/28/2026
 - **Wardriver** (2026) — A crime thriller about a hacker for hire.
 
 [↑ Back to List Categories](#list-categories)
+
+### Zero Day Exploits
+
+- **Zero Days** (2016) #Documentary — Stuxnet and state-sponsored cyber operations.
+- **Cyberwar** (2016) #Documentary — (S1:E1: Stuxnet) VICE TV series, Ben Makuch travels the world to meet with hackers, government officials, and dissidents to investigate the ecosystem of cyberwarfare.
+- **StuxNet: Cyberwar** (2011) #Documentary — Stuxnet and the damage it did to Iran's nuclear program.
+
+[↑ Back to List Categories](#list-categories)
+
 
 ### Videos I am reviewing
 - **no_rollback cyberattack/hacking/malware videos by Cybernews** <https://www.youtube.com/playlist?list=PLa8oKYy_2UcMwZCA5vHL7cN_4Thbht3N1>
