@@ -43,7 +43,7 @@ Last Updated: 12/28/2026
 - [Social Engineering: Infrastructural Social Engineering, Corporate Data Collection, Data Privacy, Data Brokers](#social-engineering-infrastructural-social-engineering-corporate-data-collection-data-privacy-data-brokers)
 - [Social Engineering: Romance Scams, Spoofing, Deep-fakes, Catfishing, Online Harassment](#social-engineering-romance-scams-spoofing-deep-fakes-catfishing-online-harassment)
 - [Sensitive Data Disclosure, Data Theft, Intellectual Property, Code Theft](#sensitive-data-disclosure-data-theft-intellectual-property-code-theft)
-- [Surveillance, Spyware, Privacy](#surveillance-spyware-privacy)
+- [Spyware, Surveillance, Privacy](#spyware-surveillance-privacy)
 - [War Driving](#war-driving)
 - [Zero Day Exploits](#zero-day-exploits)
 - [Videos I am reviewing](#videos-i-am-reviewing)
@@ -419,7 +419,7 @@ Last Updated: 12/28/2026
 
 [↑ Back to List Categories](#list-categories)
 
-### Surveillance, Spyware, Privacy
+### Spyware, Surveillance, Privacy
 
 - **Surveilled** (2024) #Documentary — Ronan Farrow on the commercial spyware industry.
 - **Unlocked** (2023) — A man uses a lost phone to install spyware and stalk its owner.
