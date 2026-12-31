@@ -87,7 +87,7 @@ Last Updated: 12/30/2026
 - **The Takeover** (2022) — A Dutch thriller involving an ethical hacker and a data breach.
 - **The Hacker** (2019) — An Indian intelligence agent hunts a gang that stole data from banks, telecoms and social networks.
 - **Ashley Madison: Sex, Lies & Cyber Attacks** (2016) #Documentary — The Ashley Madison breach and its aftermath.
-- **Cyberwar** (2016) #Documentary — (S1:E3: The Sony Hack) VICE TV series, Ben Makuch travels the world to meet with hackers, government officials, and dissidents to investigate the ecosystem of cyberwarfare.
+- **Cyberwar** (2016) #Documentary — (**S1:E3: The Sony Hack**) VICE TV series, Ben Makuch travels the world to meet with hackers, government officials, and dissidents to investigate the ecosystem of cyberwarfare.
 
 [↑ Back to List Categories](#list-categories)
 
