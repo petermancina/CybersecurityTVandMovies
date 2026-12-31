@@ -111,7 +111,8 @@ Last Updated: 12/30/2026
 - **Inside the Russian Info War Machine** (2018) #Documentary — Russian trolls, hackers and information warfare.
 - **Zero Days** (2016) #Documentary — Stuxnet and state-sponsored cyber operations.
 - **Cyber War** (2016) #Documentary — Film directed by Linton Besser. How governments build cyber defenses and recruit for cyber conflict.
-- **Cyberwar** (2016) #Documentary — **(S1:E1: Stuxnet)** VICE TV series, Episode focuses on the US-Israeli exploit Stuxnet, used against Iranian uranium enrichment facilities. 
+- **Cyberwar** (2016) #Documentary — **(S1:E1: Stuxnet)** VICE TV series, Episode focuses on the US-Israeli exploit Stuxnet, used against Iranian uranium enrichment facilities.
+- **Cyberwar** (2016) #Documentary — **(S1:E5: America's Elite Hacking Force)** VICE TV series, Episode focuses on NSA's APT Tailored Access Operations (TAO)
 - **Backlight: Cyberjihad** (2016) #Documentary — Jihadist recruitment and activity online.
 - **StuxNet: Cyberwar** (2011) #Documentary — Stuxnet and the damage it did to Iran's nuclear program.
 
