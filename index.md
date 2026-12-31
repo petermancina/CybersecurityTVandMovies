@@ -110,7 +110,7 @@ Last Updated: 12/30/2026
 - **Inside the Russian Info War Machine** (2018) #Documentary — Russian trolls, hackers and information warfare.
 - **Zero Days** (2016) #Documentary — Stuxnet and state-sponsored cyber operations.
 - **Cyber War** (2016) #Documentary — Film directed by Linton Besser. How governments build cyber defenses and recruit for cyber conflict.
-- **Cyberwar** (2016) #Documentary — (S1:E1: Stuxnet) VICE TV series, Ben Makuch travels the world to meet with hackers, government officials, and dissidents to investigate the ecosystem of cyberwarfare. 
+- **Cyberwar** (2016) #Documentary — **(S1:E1: Stuxnet)** VICE TV series, Ben Makuch travels the world to meet with hackers, government officials, and dissidents to investigate the ecosystem of cyberwarfare. 
 - **Backlight: Cyberjihad** (2016) #Documentary — Jihadist recruitment and activity online.
 - **StuxNet: Cyberwar** (2011) #Documentary — Stuxnet and the damage it did to Iran's nuclear program.
 
@@ -136,7 +136,7 @@ Last Updated: 12/30/2026
 - **The Undeclared War** (2022) — (TV show) A British cyberwar thriller about a cyberattack and the people working to respond to it.
 - **The Internet of Everything** (2020) #Documentary — The Internet of Things, from appliances to city infrastructure, and its surveillance risks.
 - **Data Center: The True Cost of the Internet** (2016) #Documentary — Inside the data centers that run the internet; useful for physical security and availability.
-- **Cyberwar** (2016) #Documentary — (S1:E2: Hacking the Infrastructure) VICE TV series, Ben Makuch travels the world to meet with hackers, government officials, and dissidents to investigate the ecosystem of cyberwarfare. 
+- **Cyberwar** (2016) #Documentary — **(S1:E2: Hacking the Infrastructure)** VICE TV series, Ben Makuch travels the world to meet with hackers, government officials, and dissidents to investigate the ecosystem of cyberwarfare. 
 
 [↑ Back to List Categories](#list-categories)
 
