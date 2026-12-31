@@ -437,6 +437,7 @@ Last Updated: 12/30/2026
 - **Nothing to Hide** (2017) #Documentary — Why people accept the loss of online privacy.
 - **Thoughtcrime** (2017) #Documentary — Snowden's disclosures set beside Orwell's 1984.
 - **Weapons of Mass Surveillance** (2017) #Documentary — Western surveillance technology used by Middle Eastern governments.
+- **Cyberwar** (2016) #Documentary — **(S1:E6: Cyber Mercenaries)** VICE TV series, Episode focuses on mercenary spyware.
 - **The Haystack** (2016) #Documentary — Britain's Investigatory Powers Bill.
 - **State of Surveillance** (2016) #Documentary — Snowden explains modern government surveillance.
 - **Stingray** (2016) #Documentary — Cell-site simulators (Stingrays) and privacy.
