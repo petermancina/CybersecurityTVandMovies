@@ -240,6 +240,7 @@ Last Updated: 12/30/2026
 
 ### Hacktivism
 
+- **Cyberwar** (2016) #Documentary — **(S1:E4: Who is Anonymous?)** VICE TV series, Episode focuses on Anonymous
 - **We Are Legion: The Story of the Hacktivists** (2012) #Documentary — Hacktivism and Anonymous.
 
 [↑ Back to List Categories](#list-categories)
