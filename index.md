@@ -45,6 +45,7 @@ Last Updated: 12/30/2026
 - [Sensitive Data Disclosure, Data Theft, Intellectual Property, Code Theft](#sensitive-data-disclosure-data-theft-intellectual-property-code-theft)
 - [Spyware, Surveillance, Privacy](#spyware-surveillance-privacy)
 - [War Driving](#war-driving)
+- [Wipers](#wipers)
 - [Zero Day Exploits](#zero-day-exploits)
 - [Videos I am reviewing](#videos-i-am-reviewing)
 
@@ -456,6 +457,12 @@ Last Updated: 12/30/2026
 ### War Driving
 
 - **Wardriver** (2026) — A crime thriller about a hacker for hire.
+
+[↑ Back to List Categories](#list-categories)
+
+### Wipers
+
+- **Cyberwar** (2016) #Documentary — **(S1:E3: The Sony Hack)** VICE TV series, Episode focuses on North Korean of Sony Pictures which used a wiper.
 
 [↑ Back to List Categories](#list-categories)
 
