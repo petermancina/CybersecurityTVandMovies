@@ -112,7 +112,6 @@ Last Updated: 12/30/2026
 - **Zero Days** (2016) #Documentary — Stuxnet and state-sponsored cyber operations.
 - **Cyber War** (2016) #Documentary — Film directed by Linton Besser. How governments build cyber defenses and recruit for cyber conflict.
 - **Cyberwar** (2016) #Documentary — **(S1:E1: Stuxnet)** VICE TV series, Episode focuses on the US-Israeli exploit Stuxnet, used against Iranian uranium enrichment facilities. 
-- **Cyberwar** (2016) #Documentary — **(S1:E3: The Sony Hack)** VICE TV series, Episode focuses on North Korean (possibly APT Bureau 121) hack of Sony Pictures.
 - **Backlight: Cyberjihad** (2016) #Documentary — Jihadist recruitment and activity online.
 - **StuxNet: Cyberwar** (2011) #Documentary — Stuxnet and the damage it did to Iran's nuclear program.
 
