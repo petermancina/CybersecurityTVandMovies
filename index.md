@@ -33,7 +33,6 @@ Last Updated: 12/30/2026
 - [Internet of Things (IoT) Security](#internet-of-things-iot-security)
 - [Linux, Open-Source Software](#linux-open-source-software)
 - [Logic Bombs](#logic-bombs)
-- [Malware and Ransomware](#malware-and-ransomware)
 - [Meddler/Man in the Middle (MitM), On-path-attack](#meddlerman-in-the-middle-mitm-on-path-attack)
 - [Open Source Intelligence (OSINT), and Amateur Online Investigations](#open-source-intelligence-osint-and-amateur-online-investigations)
 - [Passwords, Brute-forcing](#passwords-brute-forcing)
@@ -48,6 +47,7 @@ Last Updated: 12/30/2026
 - [Spyware, Surveillance, Privacy, Remote Access Trojans](#spyware-surveillance-privacy-remote-access-trojans)
 - [War Driving](#war-driving)
 - [Wipers](#wipers)
+- [Worms and Ransomware](#worms-and-ransomware)
 - [Zero Day Exploits](#zero-day-exploits)
 - [Videos I am reviewing](#videos-i-am-reviewing)
 
@@ -297,14 +297,6 @@ Last Updated: 12/30/2026
 
 [↑ Back to List Categories](#list-categories)
 
-### Malware and Ransomware
-
-- **WANNACRY: Earth’s Deadliest \[Computer\] Virus** (2021) #Documentary — How the WannaCry ransomware worm spread.
-- **MY.DOOM: Earth’s Deadliest \[Computer\] Virus** (2021) #Documentary — The MyDoom email worm and why white-hat defenders matter.
-- **WannaCry: The Marcus Hutchins Story** (2019) #Documentary — Marcus Hutchins, who stopped WannaCry and was later arrested over banking malware.
-
-[↑ Back to List Categories](#list-categories)
-
 ### Meddler/Man in the Middle (MitM), On-path-attack
 
 - **Cyberwar** (2016) #Documentary — **(S1:E7: Syria's Cyber Battlefields )** VICE TV series, Episode focuses on the Syrian Electronic Army, Syrian Malware Team, RATs, MitM
@@ -480,6 +472,14 @@ Last Updated: 12/30/2026
 ### Wipers
 
 - **Cyberwar** (2016) #Documentary — **(S1:E3: The Sony Hack)** VICE TV series, Episode focuses on North Korean hack of Sony Pictures which used a wiper.
+
+[↑ Back to List Categories](#list-categories)
+
+### Worms and Ransomware
+
+- **WANNACRY: Earth’s Deadliest \[Computer\] Virus** (2021) #Documentary — How the WannaCry ransomware worm spread.
+- **MY.DOOM: Earth’s Deadliest \[Computer\] Virus** (2021) #Documentary — The MyDoom email worm and why white-hat defenders matter.
+- **WannaCry: The Marcus Hutchins Story** (2019) #Documentary — Marcus Hutchins, who stopped WannaCry and was later arrested over banking malware.
 
 [↑ Back to List Categories](#list-categories)
 
