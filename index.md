@@ -444,7 +444,7 @@ Last Updated: 12/30/2026
 - **Thoughtcrime** (2017) #Documentary — Snowden's disclosures set beside Orwell's 1984.
 - **Weapons of Mass Surveillance** (2017) #Documentary — Western surveillance technology used by Middle Eastern governments.
 - **Cyberwar** (2016) #Documentary — **(S1:E6: Cyber Mercenaries)** VICE TV series, Episode focuses on spyware vendor Hacking Team.
-- - **Cyberwar** (2016) #Documentary — **(S1:E7: Syria's Cyber Battlefields )** VICE TV series, Episode focuses on the Syrian Electronic Army, Syrian Malware Team, Remote Access Trojans (RAT)
+- **Cyberwar** (2016) #Documentary — **(S1:E7: Syria's Cyber Battlefields )** VICE TV series, Episode focuses on the Syrian Electronic Army, Syrian Malware Team, Remote Access Trojans (RAT)
 - **The Haystack** (2016) #Documentary — Britain's Investigatory Powers Bill.
 - **State of Surveillance** (2016) #Documentary — Snowden explains modern government surveillance.
 - **Stingray** (2016) #Documentary — Cell-site simulators (Stingrays) and privacy.
