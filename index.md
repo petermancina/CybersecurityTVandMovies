@@ -14,7 +14,7 @@ Last Updated: 12/30/2026
 - [Availability, Government Internet Shutdowns](#availability-government-internet-shutdowns)
 - [Blue Teams, Digital Forensics, Incident Response (DFIR)](#blue-teams-digital-forensics-incident-response-dfir)
 - [Botnets](#botnets)
-- [Breaches](#breaches)
+- [Breaches, Intellectual Property Theft, Source Code Theft, Trade Secret Theft](#breaches-intellectual-property-theft-source-code-theft-trade-secret-theft)
 - [Critical Infrastructure Cyberattacks, Operational Technology, Industrial Control Systems (ICS)](#critical-infrastructure-cyberattacks-operational-technology-industrial-control-systems-ics)
 - [Cryptography](#cryptography)
 - [Cyberwarfare, State APTs or State-Sanctioned Private APTs, National Security, Greyhats](#cyberwarfare-state-apts-or-state-sanctioned-private-apts-national-security-greyhats)
@@ -82,7 +82,7 @@ Last Updated: 12/30/2026
 
 [↑ Back to List Categories](#list-categories)
 
-### Breaches, Intellectual Property Theft, Source Code Theft
+### Breaches, Intellectual Property Theft, Source Code Theft, Trade Secret Theft
 
 - **Most Wanted: Teen Hacker** (2025) #Documentary — Finnish hacker Julius Kivimäki (Lizard Squad) documentary series follows his illegal activities, told alongside interviews with FBI agents, SWAT team members, and Kivimäki himself from prison, among others. Convicted of hacking a Finnish psychotherapy provider’s database and stealing patients’ confidential therapy records. Also turned gaming consoles into a botnet.
 - **Hackers Inc** (2023) #Documentary — One of Australia's large data breaches and the criminal groups behind such attacks.
