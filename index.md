@@ -130,6 +130,7 @@ Last Updated: 12/30/2026
 - **Cyberwar** (2016) #Documentary — **(S1:E5: America's Elite Hacking Force)** VICE TV series, Episode focuses on NSA's APT Tailored Access Operations (TAO)
 - **Cyberwar** (2016) #Documentary — **(S1:E7: Syria's Cyber Battlefields )** VICE TV series, Episode focuses on cyber warfare in the Syrian war and various non-state Syria-related groups
 - **Cyberwar** (2016) #Documentary — **(S1:E8: Hacked By China)** VICE TV series, Episode focuses on China hacking major US corporations, including Google through phishing, Aurora Panda/Hidden Lynx, PLA unit 61398
+- **Cyberwar** (2016) #Documentary — **(S1:E9: Israel: Cyber Nation)** VICE TV series, Episode focuses on Israel, spyware, Duqu 2.0, unit 8200
 - **Backlight: Cyberjihad** (2016) #Documentary — Jihadist recruitment and activity online.
 - **StuxNet: Cyberwar** (2011) #Documentary — Stuxnet and the damage it did to Iran's nuclear program.
 
@@ -140,6 +141,7 @@ Last Updated: 12/30/2026
 - **Tehran** (2020–present) — (TV show) Israeli spy thriller following Tamar Rabinyan, a Mossad agent and computer hacker who goes undercover in Tehran.
 - **Unit 8200** (2017) #Documentary — Israel's signals-intelligence Unit 8200 and how it trains its people.
 - **Cyberwar** (2016) #Documentary — **(S1:E8: Hacked By China)** VICE TV series, Episode focuses briefly on hacking US Office of Personnel Management, civil servant security clearance files
+- **Cyberwar** (2016) #Documentary — **(S1:E9: Israel: Cyber Nation)** VICE TV series, Episode focuses on Israel, spyware, Duqu 2.0, unit 8200
 - **23** (1998) — German drama based on Karl Koch, who hacked military and government systems and sold to the KGB.
 - **The KGB, The Computer and Me** (1990) — About an investigation that led US intelligence to a computer programmer who worked for the KGB.
 
@@ -454,6 +456,7 @@ Last Updated: 12/30/2026
 - **Weapons of Mass Surveillance** (2017) #Documentary — Western surveillance technology used by Middle Eastern governments.
 - **Cyberwar** (2016) #Documentary — **(S1:E6: Cyber Mercenaries)** VICE TV series, Episode focuses on spyware vendor Hacking Team.
 - **Cyberwar** (2016) #Documentary — **(S1:E7: Syria's Cyber Battlefields )** VICE TV series, episode focuses on various Syria related groups, Remote Access Trojans (RAT)
+- **Cyberwar** (2016) #Documentary — **(S1:E9: Israel: Cyber Nation)** VICE TV series, Episode focuses on Israel, spyware, Duqu 2.0
 - **The Haystack** (2016) #Documentary — Britain's Investigatory Powers Bill.
 - **State of Surveillance** (2016) #Documentary — Snowden explains modern government surveillance.
 - **Stingray** (2016) #Documentary — Cell-site simulators (Stingrays) and privacy.
