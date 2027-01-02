@@ -43,7 +43,7 @@ Last Updated: 12/30/2026
 - [Social Engineering: Pre-texting, Fraud, Scamming](#social-engineering-pre-texting-fraud-scamming)
 - [Social Engineering: Infrastructural Social Engineering, Corporate Data Collection, Data Privacy, Data Brokers](#social-engineering-infrastructural-social-engineering-corporate-data-collection-data-privacy-data-brokers)
 - [Social Engineering: Romance Scams, Spoofing, Deep-fakes, Catfishing, Online Harassment](#social-engineering-romance-scams-spoofing-deep-fakes-catfishing-online-harassment)
-- [Sensitive Data Disclosure, Data Theft, Intellectual Property, Code Theft](#sensitive-data-disclosure-data-theft-intellectual-property-code-theft)
+- [Sensitive Data Disclosure](#sensitive-data-disclosure)
 - [Spyware, Surveillance, Privacy, Remote Access Trojans(RATs)](#spyware-surveillance-privacy-remote-access-trojans-rats)
 - [War Driving](#war-driving)
 - [Wipers](#wipers)
@@ -359,7 +359,7 @@ Last Updated: 12/30/2026
 
 [↑ Back to List Categories](#list-categories)
 
-### Sensitive Data Disclosure, Data Theft, Intellectual Property, Code Theft
+### Sensitive Data Disclosure
 
 - **Most Wanted: Teen Hacker** (2025) #Documentary — Documentary series about Finnish hacker Julius Kivimäki (Lizard Squad) convicted of hacking a Finnish psychotherapy provider’s database and stealing patients’ confidential therapy records.
 - **Julian Assange: Revolution Now** (2020) #Documentary — Assange's path from coder to defendant.
