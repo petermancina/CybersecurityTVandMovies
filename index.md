@@ -44,7 +44,7 @@ Last Updated: 12/30/2026
 - [Social Engineering: Infrastructural Social Engineering, Corporate Data Collection, Data Privacy, Data Brokers](#social-engineering-infrastructural-social-engineering-corporate-data-collection-data-privacy-data-brokers)
 - [Social Engineering: Romance Scams, Spoofing, Deep-fakes, Catfishing, Online Harassment](#social-engineering-romance-scams-spoofing-deep-fakes-catfishing-online-harassment)
 - [Sensitive Data Disclosure, Data Theft, Intellectual Property, Code Theft](#sensitive-data-disclosure-data-theft-intellectual-property-code-theft)
-- [Spyware, Surveillance, Privacy, Remote Access Trojans](#spyware-surveillance-privacy-remote-access-trojans)
+- [Spyware, Surveillance, Privacy, Remote Access Trojans(RATs)](#spyware-surveillance-privacy-remote-access-trojans-rats)
 - [War Driving](#war-driving)
 - [Wipers](#wipers)
 - [Worms and Ransomware](#worms-and-ransomware)
@@ -429,7 +429,7 @@ Last Updated: 12/30/2026
 
 [↑ Back to List Categories](#list-categories)
 
-### Spyware, Surveillance, Privacy, Remote Access Trojans (RAT)
+### Spyware, Surveillance, Privacy, Remote Access Trojans (RATs)
 
 - **Surveilled** (2024) #Documentary — Ronan Farrow on the commercial spyware industry.
 - **Unlocked** (2023) — A man uses a lost phone to install spyware and stalk its owner.
