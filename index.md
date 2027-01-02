@@ -87,6 +87,7 @@ Last Updated: 12/30/2026
 - **Most Wanted: Teen Hacker** (2025) #Documentary — Finnish hacker Julius Kivimäki (Lizard Squad) documentary series follows his illegal activities, told alongside interviews with FBI agents, SWAT team members, and Kivimäki himself from prison, among others. Convicted of hacking a Finnish psychotherapy provider’s database and stealing patients’ confidential therapy records. Also turned gaming consoles into a botnet.
 - **Hackers Inc** (2023) #Documentary — One of Australia's large data breaches and the criminal groups behind such attacks.
 - **Invisible Hacker** (2023) — Two hackers try to stop a major breach at a US corporation.
+- **Hacking Google** (2022) #Documentary — (on YouTube) Interviews with Blue and Red Team members at Google, highlights the cyberattack on Google named Operation Aurora
 - **The Takeover** (2022) — A Dutch thriller involving an ethical hacker and a data breach.
 - **The Hacker** (2019) — An Indian intelligence agent hunts a gang that stole data from banks, telecoms and social networks.
 - **Ashley Madison: Sex, Lies & Cyber Attacks** (2016) #Documentary — The Ashley Madison breach and its aftermath. 
