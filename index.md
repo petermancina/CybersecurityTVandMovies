@@ -17,11 +17,12 @@ Last Updated: 12/30/2026
 - [Breaches](#breaches)
 - [Cryptography](#cryptography)
 - [Cyberwarfare, State APTs or State-Sanctioned Private APTs, National Security, Greyhats](#cyberwarfare-state-apts-or-state-sanctioned-private-apts-national-security-greyhats)
-- [Data Center Security](#data-center-security)
-- [Data Integrity, Evidence Integrity](#data-integrity-evidence-integrity)
 - [Critical Infrastructure Cyberattacks, Operational Technology, Industrial Control Systems (ICS)](#critical-infrastructure-cyberattacks-operational-technology-industrial-control-systems-ics)
 - [Cyber Espionage](#cyber-espionage)
+- [Cyber Militias](#cyber-militias)
 - [Dark Web, Bullet-proof Hosting, Dark Web Marketplaces](#dark-web-bullet-proof-hosting-dark-web-marketplaces)
+- [Data Center Security](#data-center-security)
+- [Data Integrity, Evidence Integrity](#data-integrity-evidence-integrity)
 - [Financial Cybercrime, Cryptocurrency-Focused, Crypto Cybersecurity Investigations](#financial-cybercrime-cryptocurrency-focused-crypto-cybersecurity-investigations)
 - [Hacker Culture](#hacker-culture)
 - [Hacking Elections](#hacking-elections)
@@ -33,6 +34,7 @@ Last Updated: 12/30/2026
 - [Linux, Open-Source Software](#linux-open-source-software)
 - [Logic Bombs](#logic-bombs)
 - [Malware and Ransomware](#malware-and-ransomware)
+- [Meddler/Man in the Middle (MitM), On-path-attack](#meddler/man-in-the-middle-mitm-on-path-attack)
 - [Open Source Intelligence (OSINT), and Amateur Online Investigations](#open-source-intelligence-osint-and-amateur-online-investigations)
 - [Passwords, Brute-forcing](#passwords-brute-forcing)
 - [Pentesting](#pentesting)
@@ -43,7 +45,7 @@ Last Updated: 12/30/2026
 - [Social Engineering: Infrastructural Social Engineering, Corporate Data Collection, Data Privacy, Data Brokers](#social-engineering-infrastructural-social-engineering-corporate-data-collection-data-privacy-data-brokers)
 - [Social Engineering: Romance Scams, Spoofing, Deep-fakes, Catfishing, Online Harassment](#social-engineering-romance-scams-spoofing-deep-fakes-catfishing-online-harassment)
 - [Sensitive Data Disclosure, Data Theft, Intellectual Property, Code Theft](#sensitive-data-disclosure-data-theft-intellectual-property-code-theft)
-- [Spyware, Surveillance, Privacy](#spyware-surveillance-privacy)
+- [Spyware, Surveillance, Privacy, Remote Access Trojans](#spyware-surveillance-privacy-remote-access-trojans)
 - [War Driving](#war-driving)
 - [Wipers](#wipers)
 - [Zero Day Exploits](#zero-day-exploits)
@@ -118,19 +120,6 @@ Last Updated: 12/30/2026
 
 [↑ Back to List Categories](#list-categories)
 
-### Data Center Security
-
-- **Data Center: The True Cost of the Internet** (2016) #Documentary — Inside the data centers that run the internet; useful for physical security and availability.
-
-[↑ Back to List Categories](#list-categories)
-
-### Data Integrity, Evidence Integrity
-
-- **The Capture** (2019–present) — A British thriller about surveillance, manipulated video, and whether recorded evidence can be trusted.
-- **Digital Amnesia** (2014) #Documentary — How fragile digital storage is, and who is trying to preserve data.
-
-[↑ Back to List Categories](#list-categories)
-
 ### Critical Infrastructure Cyberattacks, Operational Technology, Industrial Control Systems (ICS)
 
 - **Leave the World Behind** (2023) — Follows a family on vacation who are interrupted by the unprecedented arrival of two strangers seeking refuge from a mysterious nation-wide cyber incident.
@@ -148,6 +137,12 @@ Last Updated: 12/30/2026
 - **Unit 8200** (2017) #Documentary — Israel's signals-intelligence Unit 8200 and how it trains its people.
 - **23** (1998) — German drama based on Karl Koch, who hacked military and government systems and sold to the KGB.
 - **The KGB, The Computer and Me** (1990) — About an investigation that led US intelligence to a computer programmer who worked for the KGB.
+
+[↑ Back to List Categories](#list-categories)
+
+### Cyber Militias
+
+- **Cyberwar** (2016) #Documentary — **(S1:E7: Syria's Cyber Battlefields )** VICE TV series, Episode focuses on the Syrian Electronic Army, Syrian Malware Team
 
 [↑ Back to List Categories](#list-categories)
 
@@ -169,6 +164,19 @@ Last Updated: 12/30/2026
 - **Inside The Dark Web** (2014) #Documentary — The web's hidden side and government and commercial surveillance.
 - **Black Mirror** (2011–present) — British anthology series exploring the unsettling effects of technology on society, relationships, privacy, and identity; most episodes tell a standalone story.
 
+[↑ Back to List Categories](#list-categories)
+
+### Data Center Security
+
+- **Data Center: The True Cost of the Internet** (2016) #Documentary — Inside the data centers that run the internet; useful for physical security and availability.
+
+[↑ Back to List Categories](#list-categories)
+
+### Data Integrity, Evidence Integrity
+
+- **The Capture** (2019–present) — A British thriller about surveillance, manipulated video, and whether recorded evidence can be trusted.
+- **Digital Amnesia** (2014) #Documentary — How fragile digital storage is, and who is trying to preserve data.
+  
 [↑ Back to List Categories](#list-categories)
 
 ### Financial Cybercrime, Cryptocurrency-Focused, Crypto Cybersecurity Investigations
@@ -294,6 +302,12 @@ Last Updated: 12/30/2026
 - **WANNACRY: Earth’s Deadliest \[Computer\] Virus** (2021) #Documentary — How the WannaCry ransomware worm spread.
 - **MY.DOOM: Earth’s Deadliest \[Computer\] Virus** (2021) #Documentary — The MyDoom email worm and why white-hat defenders matter.
 - **WannaCry: The Marcus Hutchins Story** (2019) #Documentary — Marcus Hutchins, who stopped WannaCry and was later arrested over banking malware.
+
+[↑ Back to List Categories](#list-categories)
+
+### Meddler/Man in the Middle (MitM), On-path-attack
+
+- **Cyberwar** (2016) #Documentary — **(S1:E7: Syria's Cyber Battlefields )** VICE TV series, Episode focuses on the Syrian Electronic Army, Syrian Malware Team, RATs, MitM
 
 [↑ Back to List Categories](#list-categories)
 
@@ -423,7 +437,7 @@ Last Updated: 12/30/2026
 
 [↑ Back to List Categories](#list-categories)
 
-### Spyware, Surveillance, Privacy
+### Spyware, Surveillance, Privacy, Remote Access Trojans (RAT)
 
 - **Surveilled** (2024) #Documentary — Ronan Farrow on the commercial spyware industry.
 - **Unlocked** (2023) — A man uses a lost phone to install spyware and stalk its owner.
@@ -438,6 +452,7 @@ Last Updated: 12/30/2026
 - **Thoughtcrime** (2017) #Documentary — Snowden's disclosures set beside Orwell's 1984.
 - **Weapons of Mass Surveillance** (2017) #Documentary — Western surveillance technology used by Middle Eastern governments.
 - **Cyberwar** (2016) #Documentary — **(S1:E6: Cyber Mercenaries)** VICE TV series, Episode focuses on spyware vendor Hacking Team.
+- - **Cyberwar** (2016) #Documentary — **(S1:E7: Syria's Cyber Battlefields )** VICE TV series, Episode focuses on the Syrian Electronic Army, Syrian Malware Team, Remote Access Trojans (RAT)
 - **The Haystack** (2016) #Documentary — Britain's Investigatory Powers Bill.
 - **State of Surveillance** (2016) #Documentary — Snowden explains modern government surveillance.
 - **Stingray** (2016) #Documentary — Cell-site simulators (Stingrays) and privacy.
