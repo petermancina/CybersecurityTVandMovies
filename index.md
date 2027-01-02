@@ -39,6 +39,7 @@ Last Updated: 12/30/2026
 - [Pentesting](#pentesting)
 - [Phishing](#phishing)
 - [Phreaking](#phreaking)
+- [Printer Vulnerabilities, Malware, Exploits](#printer-vulnerabilities-malware-exploits)
 - [Python](#python)
 - [Social Engineering: Pre-texting, Fraud, Scamming](#social-engineering-pre-texting-fraud-scamming)
 - [Social Engineering: Infrastructural Social Engineering, Corporate Data Collection, Data Privacy, Data Brokers](#social-engineering-infrastructural-social-engineering-corporate-data-collection-data-privacy-data-brokers)
@@ -352,6 +353,10 @@ Last Updated: 12/30/2026
 - **Hackers** (1995) — A cult classic about young hackers and a corporate conspiracy.
 
 [↑ Back to List Categories](#list-categories)
+
+### Printer Vulnerabilities, Malware, Exploits
+
+- **Cyberwar** (2016) #Documentary — **(S1:E9: Israel: Cyber Nation)** VICE TV series, Episode focuses on Israel, spyware, Duqu 2.0, Signals Intelligence Branch (SIGINT) unit 8200, demonstration of a laser distributed printer-targeting malware
 
 ### Python
 
