@@ -15,9 +15,9 @@ Last Updated: 12/30/2026
 - [Blue Teams, Digital Forensics, Incident Response (DFIR)](#blue-teams-digital-forensics-incident-response-dfir)
 - [Botnets](#botnets)
 - [Breaches](#breaches)
+- [Critical Infrastructure Cyberattacks, Operational Technology, Industrial Control Systems (ICS)](#critical-infrastructure-cyberattacks-operational-technology-industrial-control-systems-ics)
 - [Cryptography](#cryptography)
 - [Cyberwarfare, State APTs or State-Sanctioned Private APTs, National Security, Greyhats](#cyberwarfare-state-apts-or-state-sanctioned-private-apts-national-security-greyhats)
-- [Critical Infrastructure Cyberattacks, Operational Technology, Industrial Control Systems (ICS)](#critical-infrastructure-cyberattacks-operational-technology-industrial-control-systems-ics)
 - [Cyber Espionage](#cyber-espionage)
 - [Cyber Militias](#cyber-militias)
 - [Dark Web, Bullet-proof Hosting, Dark Web Marketplaces](#dark-web-bullet-proof-hosting-dark-web-marketplaces)
@@ -82,15 +82,27 @@ Last Updated: 12/30/2026
 
 [↑ Back to List Categories](#list-categories)
 
-### Breaches
+### Breaches, Intellectual Property Theft, Source Code Theft
 
 - **Most Wanted: Teen Hacker** (2025) #Documentary — Finnish hacker Julius Kivimäki (Lizard Squad) documentary series follows his illegal activities, told alongside interviews with FBI agents, SWAT team members, and Kivimäki himself from prison, among others. Convicted of hacking a Finnish psychotherapy provider’s database and stealing patients’ confidential therapy records. Also turned gaming consoles into a botnet.
 - **Hackers Inc** (2023) #Documentary — One of Australia's large data breaches and the criminal groups behind such attacks.
 - **Invisible Hacker** (2023) — Two hackers try to stop a major breach at a US corporation.
 - **The Takeover** (2022) — A Dutch thriller involving an ethical hacker and a data breach.
 - **The Hacker** (2019) — An Indian intelligence agent hunts a gang that stole data from banks, telecoms and social networks.
-- **Ashley Madison: Sex, Lies & Cyber Attacks** (2016) #Documentary — The Ashley Madison breach and its aftermath.
+- **Ashley Madison: Sex, Lies & Cyber Attacks** (2016) #Documentary — The Ashley Madison breach and its aftermath. 
 - **Cyberwar** (2016) #Documentary — **(S1:E3: The Sony Hack)** VICE TV series, Episode focuses on North Korean hack of Sony Pictures and public data dump of their files.
+- **Cyberwar** (2016) #Documentary — **(S1:E8: Hacked By China)** VICE TV series, Episode focuses on China hacking major US corporations, including Google
+
+[↑ Back to List Categories](#list-categories)
+
+### Critical Infrastructure Cyberattacks, Operational Technology, Industrial Control Systems (ICS)
+
+- **Leave the World Behind** (2023) — Follows a family on vacation who are interrupted by the unprecedented arrival of two strangers seeking refuge from a mysterious nation-wide cyber incident.
+- **Cyber Heist** (2023) — A security engineer's AI program threatens networks across Hong Kong.
+- **The Undeclared War** (2022) — (TV show) A British cyberwar thriller about a cyberattack and the people working to respond to it.
+- **The Internet of Everything** (2020) #Documentary — The Internet of Things, from appliances to city infrastructure, and its surveillance risks.
+- **Data Center: The True Cost of the Internet** (2016) #Documentary — Inside the data centers that run the internet; useful for physical security and availability.
+- **Cyberwar** (2016) #Documentary — **(S1:E2: Hacking the Infrastructure)** VICE TV series, Ben Makuch travels the world to meet with hackers, government officials, and dissidents to investigate the ecosystem of cyberwarfare. 
 
 [↑ Back to List Categories](#list-categories)
 
@@ -115,19 +127,10 @@ Last Updated: 12/30/2026
 - **Cyber War** (2016) #Documentary — Film directed by Linton Besser. How governments build cyber defenses and recruit for cyber conflict.
 - **Cyberwar** (2016) #Documentary — **(S1:E1: Stuxnet)** VICE TV series, Episode focuses on the US-Israeli exploit Stuxnet, used against Iranian uranium enrichment facilities.
 - **Cyberwar** (2016) #Documentary — **(S1:E5: America's Elite Hacking Force)** VICE TV series, Episode focuses on NSA's APT Tailored Access Operations (TAO)
+- **Cyberwar** (2016) #Documentary — **(S1:E7: Syria's Cyber Battlefields )** VICE TV series, Episode focuses on cyber warfare in the Syrian war and various non-state Syria-related groups
+- **Cyberwar** (2016) #Documentary — **(S1:E8: Hacked By China)** VICE TV series, Episode focuses on China hacking major US corporations, including Google through phishing, Aurora Panda/Hidden Lynx, unit 61398
 - **Backlight: Cyberjihad** (2016) #Documentary — Jihadist recruitment and activity online.
 - **StuxNet: Cyberwar** (2011) #Documentary — Stuxnet and the damage it did to Iran's nuclear program.
-
-[↑ Back to List Categories](#list-categories)
-
-### Critical Infrastructure Cyberattacks, Operational Technology, Industrial Control Systems (ICS)
-
-- **Leave the World Behind** (2023) — Follows a family on vacation who are interrupted by the unprecedented arrival of two strangers seeking refuge from a mysterious nation-wide cyber incident.
-- **Cyber Heist** (2023) — A security engineer's AI program threatens networks across Hong Kong.
-- **The Undeclared War** (2022) — (TV show) A British cyberwar thriller about a cyberattack and the people working to respond to it.
-- **The Internet of Everything** (2020) #Documentary — The Internet of Things, from appliances to city infrastructure, and its surveillance risks.
-- **Data Center: The True Cost of the Internet** (2016) #Documentary — Inside the data centers that run the internet; useful for physical security and availability.
-- **Cyberwar** (2016) #Documentary — **(S1:E2: Hacking the Infrastructure)** VICE TV series, Ben Makuch travels the world to meet with hackers, government officials, and dissidents to investigate the ecosystem of cyberwarfare. 
 
 [↑ Back to List Categories](#list-categories)
 
@@ -135,6 +138,7 @@ Last Updated: 12/30/2026
 
 - **Tehran** (2020–present) — (TV show) Israeli spy thriller following Tamar Rabinyan, a Mossad agent and computer hacker who goes undercover in Tehran.
 - **Unit 8200** (2017) #Documentary — Israel's signals-intelligence Unit 8200 and how it trains its people.
+- **Cyberwar** (2016) #Documentary — **(S1:E8: Hacked By China)** VICE TV series, Episode focuses briefly on hacking US Office of Personnel Management, civil servant security clearance files
 - **23** (1998) — German drama based on Karl Koch, who hacked military and government systems and sold to the KGB.
 - **The KGB, The Computer and Me** (1990) — About an investigation that led US intelligence to a computer programmer who worked for the KGB.
 
@@ -332,6 +336,7 @@ Last Updated: 12/30/2026
 ### Phishing
 
 - **Cyberwar** (2016) #Documentary — **(S1:E7: Syria's Cyber Battlefields )** VICE TV series, episode focuses on various Syria related groups, Remote Access Trojans (RAT), phishing, social engineering
+- **Cyberwar** (2016) #Documentary — **(S1:E8: Hacked By China)** VICE TV series, Episode focuses on China hacking major US corporations, including Google through phishing
 - **Who Am I: No System Is Safe** (2014) — A German thriller that includes phishing and other social-engineering tactics. It’s stylized, but useful for discussing how attackers exploit trust rather than relying only on technical exploits.
 
 [↑ Back to List Categories](#list-categories)
