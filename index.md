@@ -142,7 +142,7 @@ Last Updated: 12/30/2026
 
 ### Cyber Militias
 
-- **Cyberwar** (2016) #Documentary — **(S1:E7: Syria's Cyber Battlefields )** VICE TV series, Episode focuses on the Syrian Electronic Army, Syrian Malware Team
+- **Cyberwar** (2016) #Documentary — **(S1:E7: Syria's Cyber Battlefields )** VICE TV series, Episode focuses on various Syria-related groups
 
 [↑ Back to List Categories](#list-categories)
 
@@ -250,6 +250,7 @@ Last Updated: 12/30/2026
 ### Hacktivism
 
 - **Cyberwar** (2016) #Documentary — **(S1:E4: Who is Anonymous?)** VICE TV series, Episode focuses on Anonymous
+- **Cyberwar** (2016) #Documentary — **(S1:E7: Syria's Cyber Battlefields )** VICE TV series, episode focuses on various Syria related groups
 - **We Are Legion: The Story of the Hacktivists** (2012) #Documentary — Hacktivism and Anonymous.
 
 [↑ Back to List Categories](#list-categories)
@@ -330,6 +331,7 @@ Last Updated: 12/30/2026
 
 ### Phishing
 
+- **Cyberwar** (2016) #Documentary — **(S1:E7: Syria's Cyber Battlefields )** VICE TV series, episode focuses on various Syria related groups, Remote Access Trojans (RAT), phishing, social engineering
 - **Who Am I: No System Is Safe** (2014) — A German thriller that includes phishing and other social-engineering tactics. It’s stylized, but useful for discussing how attackers exploit trust rather than relying only on technical exploits.
 
 [↑ Back to List Categories](#list-categories)
@@ -444,7 +446,7 @@ Last Updated: 12/30/2026
 - **Thoughtcrime** (2017) #Documentary — Snowden's disclosures set beside Orwell's 1984.
 - **Weapons of Mass Surveillance** (2017) #Documentary — Western surveillance technology used by Middle Eastern governments.
 - **Cyberwar** (2016) #Documentary — **(S1:E6: Cyber Mercenaries)** VICE TV series, Episode focuses on spyware vendor Hacking Team.
-- **Cyberwar** (2016) #Documentary — **(S1:E7: Syria's Cyber Battlefields )** VICE TV series, Episode focuses on the Syrian Electronic Army, Syrian Malware Team, Remote Access Trojans (RAT)
+- **Cyberwar** (2016) #Documentary — **(S1:E7: Syria's Cyber Battlefields )** VICE TV series, episode focuses on various Syria related groups, Remote Access Trojans (RAT)
 - **The Haystack** (2016) #Documentary — Britain's Investigatory Powers Bill.
 - **State of Surveillance** (2016) #Documentary — Snowden explains modern government surveillance.
 - **Stingray** (2016) #Documentary — Cell-site simulators (Stingrays) and privacy.
@@ -486,7 +488,7 @@ Last Updated: 12/30/2026
 ### Zero Day Exploits
 
 - **Zero Days** (2016) #Documentary — Stuxnet and state-sponsored cyber operations.
-- **Cyberwar** (2016) #Documentary — (S1:E1: Stuxnet) VICE TV series, Ben Makuch travels the world to meet with hackers, government officials, and dissidents to investigate the ecosystem of cyberwarfare.
+- **Cyberwar** (2016) #Documentary — **(S1:E1: Stuxnet)** VICE TV series, Ben Makuch travels the world to meet with hackers, government officials, and dissidents to investigate the ecosystem of cyberwarfare.
 - **StuxNet: Cyberwar** (2011) #Documentary — Stuxnet and the damage it did to Iran's nuclear program.
 
 [↑ Back to List Categories](#list-categories)
