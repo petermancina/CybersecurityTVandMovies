@@ -276,6 +276,7 @@ Last Updated: 12/30/2026
 - **Official Secrets** (2019) — Katharine Gun leaks a memo about a US spying request before the Iraq War.
 - **Snowden** (2016) — Dramatized biographical thriller about Edward Snowden and the mass-surveillance disclosures.
 - **I.T.** (2016) — A contract IT consultant abuses his access to a client's smart home and network; useful for third-party risk.
+- **Cyberwar** (2016) #Documentary — **(S1:E8: Hacked By China)** VICE TV series, Episode discusses an insider threat at American Superconductor that sold trade secrets to China
 - **Mr. Robot** (2015–2019) — The standout hacker drama: a cybersecurity engineer gets drawn into a campaign against a powerful corporation. Cybersecurity professionals advised on the technical aspects of all the hacks.
 - **Citizenfour** (2014) #Documentary — Edward Snowden and the journalists involved in the surveillance disclosures; focused on privacy, surveillance, and source security
 - **The Fifth Estate** (2013) — WikiLeaks, leaks, and information ethics.
