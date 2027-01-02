@@ -34,7 +34,7 @@ Last Updated: 12/30/2026
 - [Linux, Open-Source Software](#linux-open-source-software)
 - [Logic Bombs](#logic-bombs)
 - [Malware and Ransomware](#malware-and-ransomware)
-- [Meddler/Man in the Middle (MitM), On-path-attack](#meddler-man-in-the-middle-mitm-on-path-attack)
+- [Meddler/Man in the Middle (MitM), On-path-attack](#meddlerman-in-the-middle-mitm-on-path-attack)
 - [Open Source Intelligence (OSINT), and Amateur Online Investigations](#open-source-intelligence-osint-and-amateur-online-investigations)
 - [Passwords, Brute-forcing](#passwords-brute-forcing)
 - [Pentesting](#pentesting)
